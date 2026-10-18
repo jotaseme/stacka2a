@@ -1,0 +1,40 @@
+{
+  "slug": "a2a-mcp-incident-commander",
+  "name": "A2A MCP Incident Commander",
+  "description": "Autonomous Multi-Agent SRE & DevSecOps Incident Response Platform built with LangGraph, A2A Protocol, FastMCP, FastAPI, and Streamlit.",
+  "provider": {
+    "name": "ErfanSaraee",
+    "url": "https://github.com/ErfanSaraee"
+  },
+  "repository": "https://github.com/ErfanSaraee/a2a-mcp-incident-commander",
+  "category": "infrastructure",
+  "tags": [
+    "agentic-ai",
+    "devsecops",
+    "docker",
+    "fastmcp",
+    "langgraph",
+    "llm-engineering",
+    "mcp",
+    "multi-agent-systems",
+    "pytest",
+    "python"
+  ],
+  "framework": "langgraph",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-10-17",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

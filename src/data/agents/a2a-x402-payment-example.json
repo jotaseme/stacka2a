@@ -1,0 +1,36 @@
+{
+  "slug": "a2a-x402-payment-example",
+  "name": "A2A X402 Payment Example",
+  "description": "Minimal A2A client that pays per task with x402 (A2A x402 extension): payment-required task, signed USDC payment, completed task with receipt",
+  "provider": {
+    "name": "agentsvc",
+    "url": "https://github.com/agentsvc"
+  },
+  "repository": "https://github.com/agentsvc/a2a-x402-payment-example",
+  "category": "finance",
+  "tags": [
+    "a2a-protocol",
+    "ai-agents",
+    "payments",
+    "usdc",
+    "x402"
+  ],
+  "framework": "custom",
+  "language": "typescript",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://agentsvc.io",
+  "sdks": [
+    "typescript"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-10-17",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

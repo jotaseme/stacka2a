@@ -1,7 +1,7 @@
 {
   "slug": "aegisgate-platform",
   "name": "Aegisgate Platform",
-  "description": "AegisGate Platform — Enterprise AI security gateway. Inspects every request and response to any AI service, catching secrets, PII, prompt injections, and compliance violations in real time. Six pillars, 176 patterns, 31 frameworks. One binary. Zero dependencies.",
+  "description": "AegisGate Platform — Enterprise AI security gateway. Inspects every request and response to any AI service. Regex + neural detection for secrets, PII, prompt injections, and compliance violations. Six pillars, 223 patterns, 31 frameworks. One binary. Zero dependencies.",
   "provider": {
     "name": "aegisgatesecurity",
     "url": "https://github.com/aegisgatesecurity"
@@ -34,7 +34,7 @@
     "go"
   ],
   "githubStars": 0,
-  "lastUpdated": "2026-10-11",
+  "lastUpdated": "2026-10-18",
   "official": false,
   "selfHosted": true,
   "license": "NOASSERTION"

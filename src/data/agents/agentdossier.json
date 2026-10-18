@@ -10,12 +10,15 @@
   "category": "enterprise",
   "tags": [
     "agent-to-agent-protocol",
+    "agent-trace",
+    "agent-traces",
     "agentic-resource-discovery",
     "ai-agents",
     "ai-agents-registry",
     "compliance",
     "mcp",
-    "registry"
+    "registry",
+    "trace"
   ],
   "framework": "custom",
   "language": "python",
@@ -31,7 +34,7 @@
     "python"
   ],
   "githubStars": 2,
-  "lastUpdated": "2026-10-11",
+  "lastUpdated": "2026-10-12",
   "official": false,
   "selfHosted": true,
   "license": "MIT"

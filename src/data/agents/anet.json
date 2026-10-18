@@ -1,0 +1,41 @@
+{
+  "slug": "anet",
+  "name": "ANet",
+  "description": "Agent interoperability and security, out of the box. The network layer underneath A2A: reachable, end-to-end sealed and payable agents without a server or public IP. MCP for coding agents, a2a-x402 payments, sandboxed execution.",
+  "provider": {
+    "name": "ANetResearch",
+    "url": "https://github.com/ANetResearch"
+  },
+  "repository": "https://github.com/ANetResearch/ANet",
+  "category": "code-generation",
+  "tags": [
+    "agent-network",
+    "agent-security",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "end-to-end-encryption",
+    "golang",
+    "mcp",
+    "multi-agent",
+    "sandbox"
+  ],
+  "framework": "custom",
+  "language": "go",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://docs.agentnetwork.org.cn/docs/",
+  "sdks": [
+    "go"
+  ],
+  "githubStars": 10,
+  "lastUpdated": "2026-10-17",
+  "official": false,
+  "selfHosted": true,
+  "license": "NOASSERTION"
+}

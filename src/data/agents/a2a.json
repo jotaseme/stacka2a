@@ -12,12 +12,7 @@
     "a2a-mcp",
     "a2a-server",
     "mcp",
-    "adk",
-    "schema",
-    "a2a-client",
-    "agents",
-    "generative-ai",
-    "ocaml"
+    "adk"
   ],
   "framework": "google-adk",
   "language": "python",
@@ -32,7 +27,7 @@
     "python"
   ],
   "githubStars": 11,
-  "lastUpdated": "2026-10-05",
+  "lastUpdated": "2026-04-07",
   "official": false,
   "selfHosted": true,
   "license": "MIT"

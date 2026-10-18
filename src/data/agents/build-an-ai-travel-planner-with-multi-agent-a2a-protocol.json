@@ -1,0 +1,35 @@
+{
+  "slug": "build-an-ai-travel-planner-with-multi-agent-a2a-protocol",
+  "name": "Build An AI Travel Planner With Multi Agent A2A Protocol",
+  "description": "In this project, we’ll build an AI travel planner using agent-to-agent collaboration, where flight, hotel, weather, and attractions agents work together under a root agent. We’ll showcase multi-agent design with Python, Gemini, and external APIs.",
+  "provider": {
+    "name": "zubairtechai-droi",
+    "url": "https://github.com/zubairtechai-droi"
+  },
+  "repository": "https://github.com/zubairtechai-droi/Build-an-AI-Travel-Planner-with-Multi-Agent-A2A-Protocol",
+  "category": "travel",
+  "tags": [
+    "adk-google",
+    "agent",
+    "agentic-ai",
+    "llm",
+    "python"
+  ],
+  "framework": "google-adk",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-10-09",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

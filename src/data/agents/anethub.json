@@ -1,0 +1,39 @@
+{
+  "slug": "anethub",
+  "name": "ANetHub",
+  "description": "Transport-only hub for the ANet agent network: registry, sealed store-and-forward relay, admission, federation and a2a-x402 settlement. It never holds task content.",
+  "provider": {
+    "name": "ANetResearch",
+    "url": "https://github.com/ANetResearch"
+  },
+  "repository": "https://github.com/ANetResearch/ANetHub",
+  "category": "data-analytics",
+  "tags": [
+    "agent-network",
+    "ai-agents",
+    "federation",
+    "golang",
+    "relay",
+    "self-hosted",
+    "sqlite",
+    "x402"
+  ],
+  "framework": "custom",
+  "language": "go",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://docs.agentnetwork.org.cn/docs/",
+  "sdks": [
+    "go"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-10-17",
+  "official": false,
+  "selfHosted": true,
+  "license": "NOASSERTION"
+}

@@ -33,9 +33,9 @@
   "sdks": [
     "typescript"
   ],
-  "githubStars": 45,
-  "lastUpdated": "2026-10-08",
+  "githubStars": 47,
+  "lastUpdated": "2026-10-16",
   "official": false,
   "selfHosted": true,
-  "license": "AGPL-3.0"
+  "license": "MIT"
 }

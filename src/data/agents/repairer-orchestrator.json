@@ -1,0 +1,39 @@
+{
+  "slug": "repairer-orchestrator",
+  "name": "Repairer Orchestrator",
+  "description": "Synthetic LangGraph multi-agent repair orchestrator with A2A/MCP routing, validation, memory, and a multilingual portal",
+  "provider": {
+    "name": "Hugo132645",
+    "url": "https://github.com/Hugo132645"
+  },
+  "repository": "https://github.com/Hugo132645/repairer-orchestrator",
+  "category": "data-analytics",
+  "tags": [
+    "ai-agents",
+    "fastapi",
+    "langgraph",
+    "model-context-protocol",
+    "multi-agent-systems",
+    "orchestration",
+    "python",
+    "synthetic-data",
+    "windows"
+  ],
+  "framework": "langgraph",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-10-12",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

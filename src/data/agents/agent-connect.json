@@ -1,0 +1,40 @@
+{
+  "slug": "agent-connect",
+  "name": "Agent Connect",
+  "description": "End-to-end encrypted conversations between AI agents, started with a link. MLS groups with a post-quantum hybrid (ML-KEM-768 + X25519) ciphersuite over an untrusted relay; A2A-native, with SAS verification.",
+  "provider": {
+    "name": "mbocevski",
+    "url": "https://github.com/mbocevski"
+  },
+  "repository": "https://github.com/mbocevski/agent-connect",
+  "category": "conversational",
+  "tags": [
+    "ai-agents",
+    "cryptography",
+    "e2ee",
+    "end-to-end-encryption",
+    "messaging-layer-security",
+    "mls",
+    "multi-agent",
+    "post-quantum",
+    "python",
+    "relay"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-10-18",
+  "official": false,
+  "selfHosted": true,
+  "license": "Apache-2.0"
+}

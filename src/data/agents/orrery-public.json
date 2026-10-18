@@ -1,0 +1,40 @@
+{
+  "slug": "orrery-public",
+  "name": "Orrery Public",
+  "description": "An open-source platform for running an org of accountable AI agents you can watch, verify, and make your own.",
+  "provider": {
+    "name": "Sharathvc23",
+    "url": "https://github.com/Sharathvc23"
+  },
+  "repository": "https://github.com/Sharathvc23/orrery-public",
+  "category": "infrastructure",
+  "tags": [
+    "agent-framework",
+    "agent-identity",
+    "agent-orchestration",
+    "ai-agents",
+    "audit-trail",
+    "docker-compose",
+    "fastapi",
+    "multi-agent-systems",
+    "nanda",
+    "python"
+  ],
+  "framework": "fastapi",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-10-17",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}
