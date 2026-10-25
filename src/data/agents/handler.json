@@ -14,11 +14,11 @@
     "a2a-server",
     "adk",
     "agent",
+    "agent-skills",
     "ai",
     "ai-agents",
     "cli",
-    "litellm",
-    "mcp"
+    "litellm"
   ],
   "framework": "google-adk",
   "language": "python",
@@ -34,7 +34,7 @@
     "python"
   ],
   "githubStars": 46,
-  "lastUpdated": "2026-10-16",
+  "lastUpdated": "2026-10-24",
   "official": false,
   "selfHosted": true,
   "license": "GPL-3.0"

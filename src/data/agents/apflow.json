@@ -29,12 +29,12 @@
     "multiTurn": false
   },
   "authType": "none",
-  "endpointUrl": "https://aipartnerup.com/",
+  "endpointUrl": "https://www.aiperceivable.com/products/apflow/",
   "sdks": [
     "python"
   ],
-  "githubStars": 9,
-  "lastUpdated": "2026-07-18",
+  "githubStars": 15,
+  "lastUpdated": "2026-10-24",
   "official": false,
   "selfHosted": true,
   "license": "NOASSERTION"

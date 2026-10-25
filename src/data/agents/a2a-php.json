@@ -33,12 +33,13 @@
     "multiTurn": false
   },
   "authType": "none",
+  "endpointUrl": "https://andreibesleaga.github.io/a2a-php/",
   "sdks": [
     "python",
     "typescript"
   ],
   "githubStars": 3,
-  "lastUpdated": "2026-10-17",
+  "lastUpdated": "2026-10-22",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

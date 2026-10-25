@@ -1,0 +1,40 @@
+{
+  "slug": "referral-easy",
+  "name": "Referral Easy",
+  "description": "🏥 Multi-agent AI demo for healthcare referrals, provider matching, insurance checks, and appointment scheduling. Built with Google ADK, A2A, and A2UI.",
+  "provider": {
+    "name": "akilicarslan",
+    "url": "https://github.com/akilicarslan"
+  },
+  "repository": "https://github.com/akilicarslan/Referral-Easy",
+  "category": "orchestration",
+  "tags": [
+    "a2ui",
+    "a2ui-protocol",
+    "fastapi",
+    "generative-ai",
+    "google-adk",
+    "healthcare",
+    "healthcare-ai",
+    "multi-agent",
+    "multi-agent-orchestration",
+    "multi-agent-systems"
+  ],
+  "framework": "google-adk",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-10-20",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

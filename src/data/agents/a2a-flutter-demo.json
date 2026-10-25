@@ -9,10 +9,9 @@
   "repository": "https://github.com/alanpaul1969/a2a-flutter-demo",
   "category": "conversational",
   "tags": [
-    "agent2agent",
+    "a2a-protocol",
     "deepseek-harness",
-    "flutter",
-    "a2a-protocol"
+    "flutter"
   ],
   "framework": "custom",
   "language": "python",

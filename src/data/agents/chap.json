@@ -29,13 +29,13 @@
     "multiTurn": false
   },
   "authType": "none",
-  "endpointUrl": "https://chap.brightbeam.works/",
+  "endpointUrl": "https://brightbeam.works/chap",
   "sdks": [
     "python",
     "typescript"
   ],
-  "githubStars": 110,
-  "lastUpdated": "2026-10-14",
+  "githubStars": 121,
+  "lastUpdated": "2026-10-22",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

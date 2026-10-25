@@ -1,0 +1,40 @@
+{
+  "slug": "fractalops-releases",
+  "name": "Fractalops Releases",
+  "description": "🌐 FractalOps (https://fractalops.ai/) — Sovereign E2EE P2P Messenger & 1-Prompt A2A Protocol for Humans and AI IDEs (Cursor, Claude Code, Codex, Antigravity)",
+  "provider": {
+    "name": "kirr-simakovs",
+    "url": "https://github.com/kirr-simakovs"
+  },
+  "repository": "https://github.com/kirr-simakovs/fractalops-releases",
+  "category": "code-generation",
+  "tags": [
+    "ai-agents",
+    "antigravity",
+    "claude-code",
+    "cursor",
+    "e2ee",
+    "fractalops",
+    "nacl",
+    "p2p-messenger",
+    "zero-trust"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://fractalops.ai/",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 2,
+  "lastUpdated": "2026-10-23",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

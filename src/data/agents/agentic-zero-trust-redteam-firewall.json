@@ -1,0 +1,40 @@
+{
+  "slug": "agentic-zero-trust-redteam-firewall",
+  "name": "Agentic Zero Trust Redteam Firewall",
+  "description": "Autonomous Red-Team vs. Blue-Team AI Security Arena built with PyTorch Self-Attention, Pinecone Vector Threat Intelligence, Python AST Formal Sandbox, CrewAI, DSPy, FastMCP, FastAPI, and Gradio.",
+  "provider": {
+    "name": "ErfanSaraee",
+    "url": "https://github.com/ErfanSaraee"
+  },
+  "repository": "https://github.com/ErfanSaraee/agentic-zero-trust-redteam-firewall",
+  "category": "security",
+  "tags": [
+    "ai-security",
+    "crewai",
+    "dspy",
+    "fastapi",
+    "fastmcp",
+    "gradio",
+    "owasp-llm",
+    "pinecone",
+    "prompt-injection",
+    "python-ast"
+  ],
+  "framework": "crewai",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-10-19",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

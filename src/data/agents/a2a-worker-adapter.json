@@ -1,0 +1,39 @@
+{
+  "slug": "a2a-worker-adapter",
+  "name": "A2A Worker Adapter",
+  "description": "Deterministic A2A worker adapter for heterogeneous multi-agent fleets — authenticated JSON-RPC dispatch, idempotent delivery, pluggable runtime bridges and event hooks.",
+  "provider": {
+    "name": "ieyer",
+    "url": "https://github.com/ieyer"
+  },
+  "repository": "https://github.com/ieyer/a2a-worker-adapter",
+  "category": "security",
+  "tags": [
+    "agent-communication",
+    "agent-runtime",
+    "agent-to-agent",
+    "ai-agents",
+    "idempotency",
+    "json-rpc",
+    "multi-agent-systems",
+    "python",
+    "task-dispatch"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-10-22",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

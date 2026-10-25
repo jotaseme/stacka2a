@@ -1,0 +1,38 @@
+{
+  "slug": "tenantback-mcp",
+  "name": "Tenantback MCP",
+  "description": "Hosted MCP server and A2A agent that audits landlord CAM reconciliations against the commercial lease. No API key.",
+  "provider": {
+    "name": "augustin-v",
+    "url": "https://github.com/augustin-v"
+  },
+  "repository": "https://github.com/augustin-v/tenantback-mcp",
+  "category": "general",
+  "tags": [
+    "ai-agent",
+    "cam-reconciliation",
+    "commercial-real-estate",
+    "lease",
+    "mcp",
+    "mcp-server"
+  ],
+  "framework": "custom",
+  "language": "unknown",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://tenantback.com",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-10-19",
+  "official": false,
+  "selfHosted": true,
+  "license": "NOASSERTION"
+}

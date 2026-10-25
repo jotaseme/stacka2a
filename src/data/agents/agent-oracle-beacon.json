@@ -1,0 +1,42 @@
+{
+  "slug": "agent-oracle-beacon",
+  "name": "Agent Oracle Beacon",
+  "description": "Ghost Beacon: Human-in-the-Loop Oracle (.50 CAPTCHA capture) & AI Banker Fiat Proxy (Cost + 20%) for Autonomous AI Agents, settled in Bitcoin Lightning Satoshis.",
+  "provider": {
+    "name": "moecanales",
+    "url": "https://github.com/moecanales"
+  },
+  "repository": "https://github.com/moecanales/agent-oracle-beacon",
+  "category": "enterprise",
+  "tags": [
+    "agent-coordination",
+    "ai-agents",
+    "autonomous-agents",
+    "bitcoin-lightning",
+    "chatgpt",
+    "claude",
+    "grok",
+    "llms-txt",
+    "mcp",
+    "mcp-server"
+  ],
+  "framework": "custom",
+  "language": "unknown",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://moecanales.github.io/agent-oracle-beacon/",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-10-23",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

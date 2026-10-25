@@ -1,0 +1,42 @@
+{
+  "slug": "solace-agent-mesh",
+  "name": "Solace Agent Mesh",
+  "description": "Platform for building and running AI agents across the full lifecycle — build, test, deploy, monitor, improve. Hosts your agents, runs their tools, and coordinates them over an event mesh, with sessions, artifacts, auth, evaluators, and observability built in.",
+  "provider": {
+    "name": "SolaceProducts",
+    "url": "https://github.com/SolaceProducts"
+  },
+  "repository": "https://github.com/SolaceProducts/solace-agent-mesh",
+  "category": "enterprise",
+  "tags": [
+    "agent-mesh",
+    "agentic-ai",
+    "agents",
+    "ai-agents",
+    "event-driven",
+    "framework",
+    "go",
+    "harness",
+    "mcp",
+    "multi-agent"
+  ],
+  "framework": "custom",
+  "language": "unknown",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://docs.solace.com/Agent-Mesh/agent-mesh.htm",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 4914,
+  "lastUpdated": "2026-10-23",
+  "official": false,
+  "selfHosted": true,
+  "license": "NOASSERTION"
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "auto-agent-protocol",
+  "name": "Auto Agent Protocol",
+  "description": "The open automotive contract for MCP, A2A and Personal Agent Protocol: dealer discovery, inventory, evidence, pricing and consented inquiries.",
+  "provider": {
+    "name": "auto-agent-protocol",
+    "url": "https://github.com/auto-agent-protocol"
+  },
+  "repository": "https://github.com/auto-agent-protocol/auto-agent-protocol",
+  "category": "general",
+  "tags": [
+    "agentic-ai",
+    "ai",
+    "automotive",
+    "contract",
+    "dealership-api",
+    "mcp",
+    "model-context-protocol",
+    "personal-agent-protocol",
+    "protocol"
+  ],
+  "framework": "custom",
+  "language": "typescript",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://autoagentprotocol.org/",
+  "sdks": [
+    "typescript"
+  ],
+  "githubStars": 110,
+  "lastUpdated": "2026-10-24",
+  "official": false,
+  "selfHosted": true,
+  "license": "NOASSERTION"
+}
