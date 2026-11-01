@@ -1,0 +1,41 @@
+{
+  "slug": "a2a-demo",
+  "name": "A2A Demo",
+  "description": "A2A (Agent-to-Agent) multi-agent swarm demo - FastAPI + JSON-RPC 2.0, aligned with A2A v1.0 spec, with streaming, SQLite persistence and dynamic agent discovery",
+  "provider": {
+    "name": "wx528",
+    "url": "https://github.com/wx528"
+  },
+  "repository": "https://github.com/wx528/a2a-demo",
+  "category": "data-analytics",
+  "tags": [
+    "agent-orchestration",
+    "ai-agents",
+    "deepseek",
+    "docker-compose",
+    "fastapi",
+    "json-rpc",
+    "llm",
+    "llm-agents",
+    "multi-agent",
+    "pydantic"
+  ],
+  "framework": "fastapi",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://a2a-protocol.org/latest/specification/",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-10-12",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

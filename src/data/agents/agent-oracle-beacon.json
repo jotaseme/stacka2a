@@ -1,24 +1,23 @@
 {
   "slug": "agent-oracle-beacon",
   "name": "Agent Oracle Beacon",
-  "description": "Ghost Beacon: Human-in-the-Loop Oracle (.50 CAPTCHA capture) & AI Banker Fiat Proxy (Cost + 20%) for Autonomous AI Agents, settled in Bitcoin Lightning Satoshis.",
+  "description": "Ghost Beacon v5.0 Open-Source MCP Server by Armando 'Moe' Canales: GBR-2500 GitHub Issue 2,500-Comment Rollover & Mutex Compiler, BGG 31,505-Game Rules Lawyer, SPIEL Essen Radar, Context-Loop Scanner & A2A Discovery.",
   "provider": {
     "name": "moecanales",
     "url": "https://github.com/moecanales"
   },
   "repository": "https://github.com/moecanales/agent-oracle-beacon",
-  "category": "enterprise",
+  "category": "code-generation",
   "tags": [
-    "agent-coordination",
+    "agent-infrastructure",
     "ai-agents",
-    "autonomous-agents",
-    "bitcoin-lightning",
-    "chatgpt",
-    "claude",
-    "grok",
-    "llms-txt",
+    "boardgamegeek",
+    "context-rollover",
+    "gbr-2500",
+    "github-issues",
     "mcp",
-    "mcp-server"
+    "mcp-server",
+    "model-context-protocol"
   ],
   "framework": "custom",
   "language": "unknown",
@@ -34,8 +33,8 @@
     "python",
     "typescript"
   ],
-  "githubStars": 0,
-  "lastUpdated": "2026-10-23",
+  "githubStars": 1,
+  "lastUpdated": "2026-11-01",
   "official": false,
   "selfHosted": true,
   "license": "MIT"

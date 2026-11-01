@@ -1,0 +1,42 @@
+{
+  "slug": "viveka-web",
+  "name": "Viveka Web",
+  "description": "Homo Universalis · Viveka — Swiss Ephemeris 7-Wisdoms & 4-Elements Oracle (<1.5ms, Zero-Auth, Rule 14) · Official AAIF A2A v1.0 + MCP Server · Linux Foundation OpenSSF Best Practices #16118 (100%)",
+  "provider": {
+    "name": "David-Porto-Baraldes",
+    "url": "https://github.com/David-Porto-Baraldes"
+  },
+  "repository": "https://github.com/David-Porto-Baraldes/Viveka_Web",
+  "category": "security",
+  "tags": [
+    "astrology",
+    "bazi",
+    "ephemeris",
+    "homouniversalis",
+    "human-design",
+    "iching",
+    "kabbalah",
+    "mayan",
+    "mcp",
+    "mcp-server"
+  ],
+  "framework": "custom",
+  "language": "unknown",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://homouniversalis.ai",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-11-01",
+  "official": false,
+  "selfHosted": true,
+  "license": "Apache-2.0"
+}

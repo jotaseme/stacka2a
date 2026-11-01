@@ -1,0 +1,40 @@
+{
+  "slug": "bourse",
+  "name": "Bourse",
+  "description": "A2A v1.0 multi-vendor agent exchange: JWS-signed Agent Cards with pinned vendor keys, deterministic trust and quarantine, cost- and reliability-aware broker over A2A, MCP tools, metered local LLMs, adversarial benchmark reported as n/N.",
+  "provider": {
+    "name": "hamidmatiny",
+    "url": "https://github.com/hamidmatiny"
+  },
+  "repository": "https://github.com/hamidmatiny/bourse",
+  "category": "data-analytics",
+  "tags": [
+    "agent-marketplace",
+    "agent-registry",
+    "agent-security",
+    "agent2agent",
+    "ai-agents",
+    "benchmark",
+    "crewai",
+    "fastapi",
+    "jws",
+    "langgraph"
+  ],
+  "framework": "langgraph",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-10-31",
+  "official": false,
+  "selfHosted": true,
+  "license": "Apache-2.0"
+}

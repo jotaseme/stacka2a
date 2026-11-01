@@ -1,7 +1,7 @@
 {
   "slug": "a2a-php",
   "name": "A2A Php",
-  "description": "A2A PHP SDK - PHP implementation of the AI A2A (Agent-to-Agent) Protocol (v0.2.5-0.3.0)",
+  "description": "A2A PHP SDK - PHP implementation of the AI A2A (Agent-to-Agent) Protocol (A2A v0.3.0)",
   "provider": {
     "name": "andreibesleaga",
     "url": "https://github.com/andreibesleaga"
@@ -15,17 +15,10 @@
     "php-sdk",
     "protocol",
     "sdk",
-    "sdk-php",
-    "agent2agent",
-    "ai-agents",
-    "json-rpc",
-    "laravel",
-    "mcp",
-    "multi-agent",
-    "php-library"
+    "sdk-php"
   ],
   "framework": "custom",
-  "language": "python",
+  "language": "unknown",
   "skills": [],
   "capabilities": {
     "streaming": false,
@@ -39,7 +32,7 @@
     "typescript"
   ],
   "githubStars": 3,
-  "lastUpdated": "2026-10-22",
+  "lastUpdated": "2026-10-30",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

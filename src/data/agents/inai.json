@@ -3,10 +3,10 @@
   "name": "Inai",
   "description": "Autonomous Agentic Coordination Framework (WIP)",
   "provider": {
-    "name": "ch4r10t33r",
-    "url": "https://github.com/ch4r10t33r"
+    "name": "svayatta",
+    "url": "https://github.com/svayatta"
   },
-  "repository": "https://github.com/ch4r10t33r/inai",
+  "repository": "https://github.com/svayatta/inai",
   "category": "general",
   "tags": [
     "agent-discovery",
@@ -31,8 +31,8 @@
     "typescript"
   ],
   "githubStars": 26,
-  "lastUpdated": "2026-03-30",
+  "lastUpdated": "2026-10-29",
   "official": false,
   "selfHosted": true,
-  "license": "NOASSERTION"
+  "license": "Apache-2.0"
 }

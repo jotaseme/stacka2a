@@ -20,7 +20,7 @@
     "zero-trust"
   ],
   "framework": "custom",
-  "language": "python",
+  "language": "unknown",
   "skills": [],
   "capabilities": {
     "streaming": false,
@@ -30,10 +30,11 @@
   "authType": "none",
   "endpointUrl": "https://fractalops.ai/",
   "sdks": [
-    "python"
+    "python",
+    "typescript"
   ],
-  "githubStars": 2,
-  "lastUpdated": "2026-10-23",
+  "githubStars": 1,
+  "lastUpdated": "2026-10-31",
   "official": false,
   "selfHosted": true,
   "license": "unknown"

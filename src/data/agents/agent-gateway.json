@@ -15,7 +15,15 @@
     "intelligent-routing",
     "mcp",
     "polymarket",
-    "x402"
+    "x402",
+    "a2a-mcp",
+    "a2a-protocol",
+    "agent-communication",
+    "agent-gateway",
+    "agent-interoperability",
+    "agent-to-agent",
+    "agentic-ai",
+    "agents"
   ],
   "framework": "custom",
   "language": "typescript",
@@ -31,7 +39,7 @@
     "typescript"
   ],
   "githubStars": 0,
-  "lastUpdated": "2026-02-15",
+  "lastUpdated": "2026-10-30",
   "official": false,
   "selfHosted": true,
   "license": "unknown"

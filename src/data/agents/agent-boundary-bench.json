@@ -1,0 +1,40 @@
+{
+  "slug": "agent-boundary-bench",
+  "name": "Agent Boundary Bench",
+  "description": "Reproducible benchmark laboratory for measuring communication boundaries in multi-agent architectures using HTTP, A2A, MCP, OpenTelemetry and k6.",
+  "provider": {
+    "name": "brunovicco",
+    "url": "https://github.com/brunovicco"
+  },
+  "repository": "https://github.com/brunovicco/agent-boundary-bench",
+  "category": "orchestration",
+  "tags": [
+    "agentic-ai",
+    "ai-agents",
+    "benchmarking",
+    "clean-architecture",
+    "distributed-systems",
+    "fastapi",
+    "k6",
+    "mcp",
+    "model-context-protocol",
+    "multi-agent-systems"
+  ],
+  "framework": "fastapi",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-10-27",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}
