@@ -1,25 +1,20 @@
 {
   "slug": "agent2agent",
-  "name": "Agent2Agent",
-  "description": "This repository demonstrates a multi-agent proof-of-concept using Microsoft Semantic Kernel and A2A Protocol",
+  "name": "Agent2agent",
+  "description": "Agent2Agent protocol ruby -- Check out the step-by-step examples in the docs.",
   "provider": {
-    "name": "Donelle",
-    "url": "https://github.com/Donelle"
+    "name": "general-intelligence-systems",
+    "url": "https://github.com/general-intelligence-systems"
   },
-  "repository": "https://github.com/Donelle/Agent2Agent",
-  "category": "conversational",
+  "repository": "https://github.com/general-intelligence-systems/agent2agent",
+  "category": "general",
   "tags": [
-    "a2a-server",
-    "ai",
-    "blazor",
-    "chatgpt",
-    "semantic-kernel",
     "async",
     "falcon",
     "ruby"
   ],
-  "framework": "semantic-kernel",
-  "language": "csharp",
+  "framework": "custom",
+  "language": "unknown",
   "skills": [],
   "capabilities": {
     "streaming": false,
@@ -27,8 +22,10 @@
     "multiTurn": false
   },
   "authType": "none",
+  "endpointUrl": "https://general-intelligence-systems.github.io/agent2agent/",
   "sdks": [
-    "csharp"
+    "python",
+    "typescript"
   ],
   "githubStars": 8,
   "lastUpdated": "2026-10-09",

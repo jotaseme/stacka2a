@@ -1,0 +1,40 @@
+{
+  "slug": "agent-mesh",
+  "name": "Agent Mesh",
+  "description": "Multi-agent shopping assistant with the production controls: permissions, human approval, redacted traces, kill switch, eval gate",
+  "provider": {
+    "name": "adel-saoud",
+    "url": "https://github.com/adel-saoud"
+  },
+  "repository": "https://github.com/adel-saoud/agent-mesh",
+  "category": "conversational",
+  "tags": [
+    "agentic-ai",
+    "ai-engineering",
+    "gemini",
+    "human-in-the-loop",
+    "langgraph",
+    "llm-agents",
+    "llmops",
+    "mcp",
+    "model-context-protocol",
+    "multi-agent"
+  ],
+  "framework": "langgraph",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-11-01",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

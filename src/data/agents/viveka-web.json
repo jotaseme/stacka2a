@@ -1,7 +1,7 @@
 {
   "slug": "viveka-web",
   "name": "Viveka Web",
-  "description": "Homo Universalis · Viveka — Swiss Ephemeris 7-Wisdoms & 4-Elements Oracle (<1.5ms, Zero-Auth, Rule 14) · Official AAIF A2A v1.0 + MCP Server · Linux Foundation OpenSSF Best Practices #16118 (100%)",
+  "description": "Homo Universalis · Viveka — Swiss Ephemeris 7-Wisdoms & 4-Elements Oracle (<1.5ms, Zero-Auth, Rule 14) · Official AAIF A2A v1.0 + MCP Server · Linux Foundation OpenSSF Best Practices GOLD #16118 (300%)",
   "provider": {
     "name": "David-Porto-Baraldes",
     "url": "https://github.com/David-Porto-Baraldes"
@@ -21,7 +21,7 @@
     "mcp-server"
   ],
   "framework": "custom",
-  "language": "unknown",
+  "language": "python",
   "skills": [],
   "capabilities": {
     "streaming": false,
@@ -31,11 +31,10 @@
   "authType": "none",
   "endpointUrl": "https://homouniversalis.ai",
   "sdks": [
-    "python",
-    "typescript"
+    "python"
   ],
-  "githubStars": 0,
-  "lastUpdated": "2026-11-01",
+  "githubStars": 1,
+  "lastUpdated": "2026-11-08",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

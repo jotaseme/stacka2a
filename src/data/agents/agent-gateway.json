@@ -17,13 +17,13 @@
     "polymarket",
     "x402",
     "a2a-mcp",
-    "a2a-protocol",
     "agent-communication",
     "agent-gateway",
     "agent-interoperability",
+    "agent-skills",
     "agent-to-agent",
-    "agentic-ai",
-    "agents"
+    "agent2agent",
+    "agentic-ai"
   ],
   "framework": "custom",
   "language": "typescript",
@@ -39,8 +39,8 @@
     "typescript"
   ],
   "githubStars": 0,
-  "lastUpdated": "2026-10-30",
+  "lastUpdated": "2026-11-02",
   "official": false,
   "selfHosted": true,
-  "license": "unknown"
+  "license": "CC-BY-4.0"
 }

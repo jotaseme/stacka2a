@@ -1,0 +1,41 @@
+{
+  "slug": "odap-gateway",
+  "name": "Odap Gateway",
+  "description": "Reference implementation of the ODAP Five Musts for governed AI-to-data workflows.",
+  "provider": {
+    "name": "open-data-agent-platform",
+    "url": "https://github.com/open-data-agent-platform"
+  },
+  "repository": "https://github.com/open-data-agent-platform/odap-gateway",
+  "category": "data-analytics",
+  "tags": [
+    "a2a-communication",
+    "a2a-gateway",
+    "agent-governance",
+    "agent-trust",
+    "ai-agents",
+    "audit-trail",
+    "bigquery",
+    "cloudflare-workers",
+    "data-governance",
+    "mcp"
+  ],
+  "framework": "custom",
+  "language": "typescript",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://googlesql.com/gateway",
+  "sdks": [
+    "typescript"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-11-07",
+  "official": false,
+  "selfHosted": true,
+  "license": "NOASSERTION"
+}

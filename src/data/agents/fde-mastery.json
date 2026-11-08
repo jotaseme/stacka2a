@@ -1,0 +1,40 @@
+{
+  "slug": "fde-mastery",
+  "name": "Fde Mastery",
+  "description": "Governed AI execution platform for enterprise agents, durable workflows, policy enforcement, integrations, evaluation and operations.",
+  "provider": {
+    "name": "LloydCoder",
+    "url": "https://github.com/LloydCoder"
+  },
+  "repository": "https://github.com/LloydCoder/fde-mastery",
+  "category": "enterprise",
+  "tags": [
+    "agentic-ai",
+    "ai-agents",
+    "ai-security",
+    "enterprise-ai",
+    "forward-deployed-engineering",
+    "model-context-protocol",
+    "multi-tenancy",
+    "python",
+    "tinlance",
+    "workflow-orchestration"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-11-08",
+  "official": false,
+  "selfHosted": true,
+  "license": "Apache-2.0"
+}

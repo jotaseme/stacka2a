@@ -1,0 +1,37 @@
+{
+  "slug": "a2a-discover",
+  "name": "A2A Discover",
+  "description": "A2A Discover Protocol (ADP): a minimal, centralized agent registry for A2A. Registry only claims: I fetched card from url at checkedAt, digest cardHash.",
+  "provider": {
+    "name": "YY-Yifei",
+    "url": "https://github.com/YY-Yifei"
+  },
+  "repository": "https://github.com/YY-Yifei/a2a-discover",
+  "category": "general",
+  "tags": [
+    "agent-discovery",
+    "agent-registry",
+    "agentcard",
+    "discovery-protocol",
+    "fastapi",
+    "openapi"
+  ],
+  "framework": "fastapi",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://a2a-protocol.org",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-11-03",
+  "official": false,
+  "selfHosted": true,
+  "license": "Apache-2.0"
+}

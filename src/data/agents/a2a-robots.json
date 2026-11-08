@@ -1,0 +1,33 @@
+{
+  "slug": "a2a-robots",
+  "name": "A2A Robots",
+  "description": "Open Source A2A Protocol Adapter SDK for Different Robots.",
+  "provider": {
+    "name": "hybroai",
+    "url": "https://github.com/hybroai"
+  },
+  "repository": "https://github.com/hybroai/a2a-robots",
+  "category": "general",
+  "tags": [
+    "a2a-agent",
+    "a2a-server",
+    "robotics"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 2,
+  "lastUpdated": "2026-11-07",
+  "official": false,
+  "selfHosted": true,
+  "license": "Apache-2.0"
+}

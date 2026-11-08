@@ -1,0 +1,40 @@
+{
+  "slug": "agent-swarm",
+  "name": "Agent Swarm",
+  "description": "Multi-agent collaboration hub: turn opencode, claude code and other AI coding tools into a swarm — dispatch tasks across workspaces via standard MCP tools, watch and answer permission prompts live from the web console, and connect through Feishu. Self-hosted with a single service + SQLite.",
+  "provider": {
+    "name": "RisingWater",
+    "url": "https://github.com/RisingWater"
+  },
+  "repository": "https://github.com/RisingWater/agent_swarm",
+  "category": "code-generation",
+  "tags": [
+    "ai-agent",
+    "ai-agents",
+    "ai-coding",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "fastapi",
+    "feishu",
+    "feishu-bot",
+    "feishu-robot"
+  ],
+  "framework": "fastapi",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-10-09",
+  "official": false,
+  "selfHosted": true,
+  "license": "AGPL-3.0"
+}

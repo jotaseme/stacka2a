@@ -1,0 +1,36 @@
+{
+  "slug": "ai-intern-week3-multi-agent-support-system",
+  "name": "AI Intern Week3 Multi Agent Support System",
+  "description": "Multi-agent customer support system built with Google ADK — router, billing, support and returns agents over the A2A protocol, with evals",
+  "provider": {
+    "name": "rmohanait",
+    "url": "https://github.com/rmohanait"
+  },
+  "repository": "https://github.com/rmohanait/AI_Intern_week3_multi-agent-support-system",
+  "category": "orchestration",
+  "tags": [
+    "customer-support",
+    "google-adk",
+    "llm",
+    "multi-agent",
+    "python",
+    "supabase"
+  ],
+  "framework": "google-adk",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-11-06",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}
