@@ -1,0 +1,40 @@
+{
+  "slug": "ductien-hub",
+  "name": "Ductien Hub",
+  "description": "Ask once, see who did the work. An AI orchestrator that routes each question to the right agent (built-in, A2A, Copilot Studio, Azure AI Foundry), with MCP tools, SharePoint knowledge, evaluation and a usage dashboard.",
+  "provider": {
+    "name": "CodeDaoVietNam",
+    "url": "https://github.com/CodeDaoVietNam"
+  },
+  "repository": "https://github.com/CodeDaoVietNam/ductien-hub",
+  "category": "orchestration",
+  "tags": [
+    "ai-agents",
+    "azure-ai-foundry",
+    "azure-openai",
+    "deepagents",
+    "deepagents-langgraph",
+    "fastapi",
+    "langchain",
+    "mcp",
+    "multi-agent",
+    "react"
+  ],
+  "framework": "langgraph",
+  "language": "typescript",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "typescript"
+  ],
+  "githubStars": 5,
+  "lastUpdated": "2026-11-14",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

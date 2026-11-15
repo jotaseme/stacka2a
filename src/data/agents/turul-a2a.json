@@ -1,17 +1,19 @@
 {
   "slug": "turul-a2a",
   "name": "Turul A2A",
-  "description": "Rust implementation of the A2A (Agent-to-Agent) Protocol v1.0",
+  "description": "Give Rust agents a common language with the Agent-to-Agent (A2A) v1.0 protocol. Stream progress over SSE, keep tasks durable and deploy on AWS Lambda. Wire interoperability tested against the official Go A2A SDK.",
   "provider": {
     "name": "aussierobots",
     "url": "https://github.com/aussierobots"
   },
   "repository": "https://github.com/aussierobots/turul-a2a",
-  "category": "general",
+  "category": "infrastructure",
   "tags": [
     "agent-to-agent",
+    "ai-agents",
     "protocol",
-    "rust"
+    "rust",
+    "turul"
   ],
   "framework": "custom",
   "language": "rust",
@@ -22,13 +24,13 @@
     "multiTurn": false
   },
   "authType": "none",
-  "endpointUrl": "https://a2a-protocol.org/",
+  "endpointUrl": "https://aussierobots.com.au/turul-a2a.html",
   "sdks": [
     "python",
     "typescript"
   ],
   "githubStars": 4,
-  "lastUpdated": "2026-11-07",
+  "lastUpdated": "2026-11-11",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

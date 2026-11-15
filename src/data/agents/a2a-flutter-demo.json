@@ -11,8 +11,7 @@
   "tags": [
     "agent2agent",
     "deepseek-harness",
-    "flutter",
-    "a2a-protocol"
+    "flutter"
   ],
   "framework": "custom",
   "language": "python",

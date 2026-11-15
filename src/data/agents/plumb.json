@@ -1,0 +1,41 @@
+{
+  "slug": "plumb",
+  "name": "Plumb",
+  "description": "Quiet pipes for noisy agents. Wraps any CLI coding agent as an A2A server: one command, one JSONL ledger, many adapters.",
+  "provider": {
+    "name": "kariemSeiam",
+    "url": "https://github.com/kariemSeiam"
+  },
+  "repository": "https://github.com/kariemSeiam/plumb",
+  "category": "code-generation",
+  "tags": [
+    "agents",
+    "ai-agents",
+    "bun",
+    "claude-code",
+    "cli",
+    "coding-agents",
+    "cursor",
+    "llm",
+    "pi",
+    "typescript"
+  ],
+  "framework": "custom",
+  "language": "typescript",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://www.npmjs.com/package/plumb-bridge",
+  "sdks": [
+    "typescript"
+  ],
+  "githubStars": 4,
+  "lastUpdated": "2026-11-09",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

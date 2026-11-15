@@ -28,8 +28,8 @@
     "typescript"
   ],
   "githubStars": 8,
-  "lastUpdated": "2026-11-08",
+  "lastUpdated": "2026-11-15",
   "official": false,
   "selfHosted": true,
-  "license": "unknown"
+  "license": "MIT"
 }

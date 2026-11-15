@@ -1,0 +1,40 @@
+{
+  "slug": "multi-agent-supply-chain-resilience-system",
+  "name": "Multi Agent Supply Chain Resilience System",
+  "description": "Multi-agent AI system for autonomous supply chain disruption detection, impact analysis, and resilient procurement using Google ADK, Gemini, MCP, and A2A protocols.",
+  "provider": {
+    "name": "abhinandansamal",
+    "url": "https://github.com/abhinandansamal"
+  },
+  "repository": "https://github.com/abhinandansamal/Multi-Agent-Supply-Chain-Resilience-System",
+  "category": "orchestration",
+  "tags": [
+    "agentic-ai",
+    "fastapi",
+    "gemini",
+    "google-adk",
+    "google-cloud",
+    "mcp",
+    "model-context-protocol",
+    "multi-agent-systems",
+    "supply-chain-management",
+    "supply-chain-resilience"
+  ],
+  "framework": "google-adk",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2025-12-03",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

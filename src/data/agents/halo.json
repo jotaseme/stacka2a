@@ -1,0 +1,41 @@
+{
+  "slug": "halo",
+  "name": "Halo",
+  "description": "TUI app for team of agents working on a2a with automatic task delegation and agent spawns. Lazy Git feel for agentic coding. Runs on Lagrange. See Demo \"ssh halo.3agents.dev\"",
+  "provider": {
+    "name": "Three-Agent-Problem",
+    "url": "https://github.com/Three-Agent-Problem"
+  },
+  "repository": "https://github.com/Three-Agent-Problem/halo",
+  "category": "code-generation",
+  "tags": [
+    "a2a-client",
+    "a2a-go",
+    "a2a-server",
+    "agents",
+    "claude-code",
+    "cli",
+    "coding-agents",
+    "devtools",
+    "terminal-multiplexer",
+    "tmux"
+  ],
+  "framework": "custom",
+  "language": "go",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://halo.3agents.dev/  ",
+  "sdks": [
+    "go"
+  ],
+  "githubStars": 7,
+  "lastUpdated": "2026-11-12",
+  "official": false,
+  "selfHosted": true,
+  "license": "Apache-2.0"
+}

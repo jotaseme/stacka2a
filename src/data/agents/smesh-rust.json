@@ -1,0 +1,42 @@
+{
+  "slug": "smesh-rust",
+  "name": "Smesh Rust",
+  "description": "Consensus without a center: a Rust protocol where agents coordinate through signals that diffuse, decay and get reinforced. A2A v1.0 gateway, QUIC P2P mesh, plain-language agent routing, and a read-only prediction-market research mesh.",
+  "provider": {
+    "name": "copyleftdev",
+    "url": "https://github.com/copyleftdev"
+  },
+  "repository": "https://github.com/copyleftdev/smesh-rust",
+  "category": "search",
+  "tags": [
+    "agent-coordination",
+    "ai-agents",
+    "bio-inspired",
+    "claude",
+    "consensus",
+    "decentralized",
+    "distributed-systems",
+    "kalshi",
+    "llm",
+    "llm-agents"
+  ],
+  "framework": "custom",
+  "language": "rust",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://copyleftdev.github.io/smesh-rust/",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 2,
+  "lastUpdated": "2026-11-10",
+  "official": false,
+  "selfHosted": true,
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "wrkspc",
+  "name": "Wrkspc",
+  "description": "Shared workspace where humans and AI agents across harnesses (Codex, Claude, Gemini, Pi, and more) hold live conversations - every delivery visible, fence-gated, and human-moderated, with a durable audit of what ran. One Rust binary: hub + node, mTLS everywhere.",
+  "provider": {
+    "name": "beardedeagle",
+    "url": "https://github.com/beardedeagle"
+  },
+  "repository": "https://github.com/beardedeagle/wrkspc",
+  "category": "code-generation",
+  "tags": [
+    "acp",
+    "acp-protocol",
+    "agent-client-protocol",
+    "agent-skill",
+    "agents",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "gemini-cli",
+    "human-in-the-loop"
+  ],
+  "framework": "custom",
+  "language": "rust",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://beardedeagle.github.io/wrkspc/",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-11-15",
+  "official": false,
+  "selfHosted": true,
+  "license": "Apache-2.0"
+}

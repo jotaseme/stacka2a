@@ -15,10 +15,10 @@
     "agent",
     "ai",
     "claude-code",
-    "codex-cli",
+    "codex",
     "crewai",
-    "generative-ai",
-    "hermes-agent"
+    "deepseek-harness",
+    "generative-ai"
   ],
   "framework": "langgraph",
   "language": "python",
@@ -33,8 +33,8 @@
   "sdks": [
     "python"
   ],
-  "githubStars": 105,
-  "lastUpdated": "2026-11-08",
+  "githubStars": 106,
+  "lastUpdated": "2026-11-15",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

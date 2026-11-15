@@ -1,0 +1,41 @@
+{
+  "slug": "a2a-vendor-negotiation-arena",
+  "name": "A2A Vendor Negotiation Arena",
+  "description": "Autonomous Agent-to-Agent (A2A) procurement negotiation arena — LangGraph + Groq bilateral bargaining state machine, FastAPI backend on Render.",
+  "provider": {
+    "name": "findsamirks-commits",
+    "url": "https://github.com/findsamirks-commits"
+  },
+  "repository": "https://github.com/findsamirks-commits/A2A-Vendor-Negotiation-Arena",
+  "category": "orchestration",
+  "tags": [
+    "a2a-communication",
+    "agentic-ai",
+    "fastapi",
+    "frontend",
+    "game-theory",
+    "groq",
+    "langgraph",
+    "multi-agent",
+    "negotiation",
+    "procurement"
+  ],
+  "framework": "langgraph",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://a2a-vendor-negotiation-arena.onrender.com",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-10-29",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

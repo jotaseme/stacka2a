@@ -1,0 +1,37 @@
+{
+  "slug": "paypal-clawpay",
+  "name": "Paypal Clawpay",
+  "description": "✨ Agent-assisted shopping with secure, device-approved PayPal payments.",
+  "provider": {
+    "name": "jiayin04",
+    "url": "https://github.com/jiayin04"
+  },
+  "repository": "https://github.com/jiayin04/paypal-clawpay",
+  "category": "finance",
+  "tags": [
+    "agent-passport-system",
+    "channel3",
+    "esp32-s3",
+    "paypal-payment-gateway",
+    "react",
+    "swiftui"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://clawpay.pages.dev/",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-11-12",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

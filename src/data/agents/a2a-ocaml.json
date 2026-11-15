@@ -1,0 +1,41 @@
+{
+  "slug": "a2a-ocaml",
+  "name": "A2A Ocaml",
+  "description": "Type-safe OCaml SDK and client for the A2A (Agent2Agent) Protocol v1.0 and v0.3, with Eio, JSON-RPC, REST, and SSE streaming.",
+  "provider": {
+    "name": "TaisonTsukada",
+    "url": "https://github.com/TaisonTsukada"
+  },
+  "repository": "https://github.com/TaisonTsukada/a2a-ocaml",
+  "category": "code-generation",
+  "tags": [
+    "agent2agent",
+    "ai-agents",
+    "eio",
+    "functional-programming",
+    "json-rpc",
+    "ocaml",
+    "sdk",
+    "server-sent-events",
+    "a2a-protocol"
+  ],
+  "framework": "custom",
+  "language": "unknown",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://ocaml.org/p/a2a-client/latest",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-11-13",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

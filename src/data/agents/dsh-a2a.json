@@ -12,7 +12,9 @@
     "deepseek-harness",
     "dsh",
     "dsh-plugin",
-    "cordis"
+    "cordis",
+    "interop",
+    "json-rpc"
   ],
   "framework": "custom",
   "language": "typescript",

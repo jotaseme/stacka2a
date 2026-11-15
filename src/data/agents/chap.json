@@ -21,7 +21,7 @@
     "model-context-protocol"
   ],
   "framework": "custom",
-  "language": "unknown",
+  "language": "python",
   "skills": [],
   "capabilities": {
     "streaming": false,
@@ -31,11 +31,10 @@
   "authType": "none",
   "endpointUrl": "https://brightbeam.works/chap",
   "sdks": [
-    "python",
-    "typescript"
+    "python"
   ],
   "githubStars": 122,
-  "lastUpdated": "2026-10-29",
+  "lastUpdated": "2026-11-13",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"
