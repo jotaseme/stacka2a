@@ -19,7 +19,7 @@
     "temporal"
   ],
   "framework": "custom",
-  "language": "python",
+  "language": "go",
   "skills": [],
   "capabilities": {
     "streaming": false,
@@ -29,10 +29,10 @@
   "authType": "none",
   "endpointUrl": "https://agentarea.ai",
   "sdks": [
-    "python"
+    "go"
   ],
   "githubStars": 70,
-  "lastUpdated": "2026-11-12",
+  "lastUpdated": "2026-11-22",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

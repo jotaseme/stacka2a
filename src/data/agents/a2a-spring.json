@@ -1,0 +1,34 @@
+{
+  "slug": "a2a-spring",
+  "name": "A2A Spring",
+  "description": "Community-maintained Spring Boot integration for the official A2A Java SDK. Spring MVC, JSON-RPC, and SSE.",
+  "provider": {
+    "name": "soheilqalamkari",
+    "url": "https://github.com/soheilqalamkari"
+  },
+  "repository": "https://github.com/soheilqalamkari/a2a-spring",
+  "category": "general",
+  "tags": [
+    "java",
+    "json-rpc",
+    "spring-boot"
+  ],
+  "framework": "spring-boot",
+  "language": "java",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://github.com/a2aproject/a2a-java/blob/main/docs/content/dev/server.md#server-integrations",
+  "sdks": [
+    "java"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-11-22",
+  "official": false,
+  "selfHosted": true,
+  "license": "NOASSERTION"
+}

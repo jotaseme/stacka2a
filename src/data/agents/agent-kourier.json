@@ -34,8 +34,8 @@
   "sdks": [
     "go"
   ],
-  "githubStars": 4,
-  "lastUpdated": "2026-11-15",
+  "githubStars": 5,
+  "lastUpdated": "2026-11-22",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

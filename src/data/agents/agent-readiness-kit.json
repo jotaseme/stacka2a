@@ -18,8 +18,7 @@
     "json-ld",
     "llms-txt",
     "mcp",
-    "seo",
-    "a2a-protocol"
+    "seo"
   ],
   "framework": "custom",
   "language": "unknown",

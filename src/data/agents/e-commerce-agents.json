@@ -1,24 +1,24 @@
 {
   "slug": "e-commerce-agents",
   "name": "E Commerce Agents",
-  "description": "6 specialized AI agents collaborating via A2A protocol to power e-commerce — product discovery, orders, pricing, reviews, inventory & support. Dual-stack (Python + .NET/C#) with generative UI. Built with Microsoft Agent Framework, FastAPI, Next.js, and PostgreSQL + pgvector.",
+  "description": "A complete, end-to-end multi-agent e-commerce application on Microsoft Agent Framework, in Python and .NET: storefront, orchestrator and five specialist agents over A2A, five orchestration modes, human approvals, evals and telemetry. Includes a 34-chapter course that builds up to it.",
   "provider": {
     "name": "nitin27may",
     "url": "https://github.com/nitin27may"
   },
   "repository": "https://github.com/nitin27may/e-commerce-agents",
-  "category": "search",
+  "category": "orchestration",
   "tags": [
+    "agent-framework",
+    "agent-orchestration",
+    "agentic-ai",
     "ai-agents",
-    "aspire-dashboard",
     "azure-openai",
     "csharp",
-    "docker",
     "dotnet",
     "e-commerce",
     "fastapi",
-    "generative-ui",
-    "microsoft-agent-framework"
+    "generative-ui"
   ],
   "framework": "fastapi",
   "language": "python",
@@ -34,7 +34,7 @@
     "python"
   ],
   "githubStars": 37,
-  "lastUpdated": "2026-09-04",
+  "lastUpdated": "2026-11-21",
   "official": false,
   "selfHosted": true,
   "license": "MIT"

@@ -1,7 +1,7 @@
 {
   "slug": "ai-safe2-framework",
   "name": "Ai Safe2 Framework",
-  "description": "The Universal Governance, Risk, Compliance (GRC) Operating System with Integrated Security for Agentic AI, Non-Human Identities, and Swarm Governance. AI SAFE² + AI Sovereignty Maturity Model (AISM), NEXUS-A2A Protocol, FORGE-Act (e.g. Marshal Plan for AI) [Dual License: MIT + CC-BY-SA]",
+  "description": "Governance, risk, compliance and security for agentic AI, non-human identities and swarms. A Rosetta Stone connecting threats, standards, controls and evidence, with AISM maturity assessment, NEXUS runtime governance and tools to build, assess and defend AI systems.",
   "provider": {
     "name": "CyberStrategyInstitute",
     "url": "https://github.com/CyberStrategyInstitute"
@@ -33,8 +33,8 @@
   "sdks": [
     "python"
   ],
-  "githubStars": 158,
-  "lastUpdated": "2026-11-15",
+  "githubStars": 159,
+  "lastUpdated": "2026-11-20",
   "official": false,
   "selfHosted": true,
   "license": "NOASSERTION"

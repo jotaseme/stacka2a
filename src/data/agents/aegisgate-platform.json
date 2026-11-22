@@ -34,8 +34,8 @@
     "go"
   ],
   "githubStars": 1,
-  "lastUpdated": "2026-11-12",
+  "lastUpdated": "2026-11-16",
   "official": false,
   "selfHosted": true,
-  "license": "NOASSERTION"
+  "license": "Apache-2.0"
 }

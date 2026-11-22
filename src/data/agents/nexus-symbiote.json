@@ -3,10 +3,10 @@
   "name": "Nexus Symbiote",
   "description": "Agent Bill of Materials (AgentBOM) covering Agentic AI Supply Chain (Data, Model, Tool, Registries, Skills, A2A/MCP Servers) Supports and Extends Cyclone 1.7 DX and SPDX 3.0  ",
   "provider": {
-    "name": "Hunzee-VC",
-    "url": "https://github.com/Hunzee-VC"
+    "name": "aisecnomad",
+    "url": "https://github.com/aisecnomad"
   },
-  "repository": "https://github.com/Hunzee-VC/Nexus-Symbiote",
+  "repository": "https://github.com/aisecnomad/Nexus-Symbiote",
   "category": "data-analytics",
   "tags": [
     "a2a-server",
@@ -34,7 +34,7 @@
     "python"
   ],
   "githubStars": 2,
-  "lastUpdated": "2026-11-15",
+  "lastUpdated": "2026-11-22",
   "official": false,
   "selfHosted": true,
   "license": "MIT"

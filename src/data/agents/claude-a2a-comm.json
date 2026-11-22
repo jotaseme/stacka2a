@@ -16,8 +16,7 @@
     "jsonrpc",
     "multi-agent",
     "python",
-    "zero-dependency",
-    "a2a-protocol"
+    "zero-dependency"
   ],
   "framework": "custom",
   "language": "python",

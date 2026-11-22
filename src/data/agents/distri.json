@@ -1,7 +1,7 @@
 {
   "slug": "distri",
   "name": "Distri",
-  "description": "Distri is A2A compatible OpenClaw like agent framework built in Rust. ",
+  "description": "Open-source embedded agents for your end users. Powering AI-native experiences with a managed agents platform.",
   "provider": {
     "name": "distrihub",
     "url": "https://github.com/distrihub"
@@ -28,7 +28,7 @@
     "typescript"
   ],
   "githubStars": 9,
-  "lastUpdated": "2026-11-11",
+  "lastUpdated": "2026-11-22",
   "official": false,
   "selfHosted": true,
   "license": "MIT"

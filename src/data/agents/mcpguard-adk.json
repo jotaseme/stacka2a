@@ -1,0 +1,37 @@
+{
+  "slug": "mcpguard-adk",
+  "name": "MCPGuard ADK",
+  "description": "Multi-agent MCP supply-chain, secret-leak, and >200K token cost-cliff auditor built on Google ADK 2.0, A2A Protocol v1.0 (Ed25519/JCS), and OpenTelemetry.",
+  "provider": {
+    "name": "Chitresh-Bhatia-264",
+    "url": "https://github.com/Chitresh-Bhatia-264"
+  },
+  "repository": "https://github.com/Chitresh-Bhatia-264/MCPGuard-ADK",
+  "category": "security",
+  "tags": [
+    "ai-agents",
+    "gemini",
+    "google-adk",
+    "mcp",
+    "mcp-security",
+    "opentelemetry",
+    "python"
+  ],
+  "framework": "google-adk",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 8,
+  "lastUpdated": "2026-11-22",
+  "official": false,
+  "selfHosted": true,
+  "license": "NOASSERTION"
+}

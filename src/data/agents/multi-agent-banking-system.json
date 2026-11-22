@@ -1,0 +1,37 @@
+{
+  "slug": "multi-agent-banking-system",
+  "name": "Multi Agent Banking System",
+  "description": "Enterprise multi-agent banking system combining Google ADK Agent-to-Agent (A2A) microservices, LangGraph intent-routed workflows, MCP database tools, and deterministic loan underwriting math.",
+  "provider": {
+    "name": "kenseiAmit",
+    "url": "https://github.com/kenseiAmit"
+  },
+  "repository": "https://github.com/kenseiAmit/multi-agent-banking-system",
+  "category": "data-analytics",
+  "tags": [
+    "fintech",
+    "google-adk",
+    "langchain",
+    "langgraph",
+    "model-context-protocol",
+    "multi-agent-systems",
+    "python"
+  ],
+  "framework": "google-adk",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-11-20",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

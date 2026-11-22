@@ -1,0 +1,38 @@
+{
+  "slug": "phygital-key-a2a",
+  "name": "Phygital Key A2A",
+  "description": "Phygital Key for A2A: an approval agent. Other agents ask, a person approves the exact action with a passkey, any service checks the signed yes offline. Built on Phygital-Key/phygital-key.",
+  "provider": {
+    "name": "Phygital-Brain",
+    "url": "https://github.com/Phygital-Brain"
+  },
+  "repository": "https://github.com/Phygital-Brain/phygital-key-a2a",
+  "category": "security",
+  "tags": [
+    "ai-agents",
+    "approval",
+    "human-in-the-loop",
+    "passkey",
+    "rust",
+    "security",
+    "webauthn"
+  ],
+  "framework": "custom",
+  "language": "rust",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-11-15",
+  "official": false,
+  "selfHosted": true,
+  "license": "Apache-2.0"
+}

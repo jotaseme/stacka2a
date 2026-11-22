@@ -11,6 +11,8 @@
   "tags": [
     "a2a-agent",
     "a2a-server",
+    "huggingface",
+    "lerobot",
     "robotics"
   ],
   "framework": "custom",
@@ -22,11 +24,12 @@
     "multiTurn": false
   },
   "authType": "none",
+  "endpointUrl": "https://hybro.ai",
   "sdks": [
     "python"
   ],
   "githubStars": 2,
-  "lastUpdated": "2026-11-13",
+  "lastUpdated": "2026-11-18",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

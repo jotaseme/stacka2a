@@ -1,0 +1,35 @@
+{
+  "slug": "u124-a2a-agent-card",
+  "name": "U124 A2A Agent Card",
+  "description": "Build and validate A2A protocol Agent Cards against the v1.0.0 field rules, with JSON-path issues, media type and URL checks and the well-known discovery URL",
+  "provider": {
+    "name": "Trysac",
+    "url": "https://github.com/Trysac"
+  },
+  "repository": "https://github.com/Trysac/u124-a2a-agent-card",
+  "category": "media-content",
+  "tags": [
+    "agent-card",
+    "ai-agents",
+    "autonomous-software-factory",
+    "proofolio-short",
+    "python"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-11-21",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

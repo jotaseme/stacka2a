@@ -1,7 +1,7 @@
 {
   "slug": "hybro",
   "name": "Hybro",
-  "description": "The open interoperability layer for AI agents. Connect your favorite agents and harnesses. Work together.",
+  "description": "The open interoperability layer for AI. Connect your favorite agents and robots. Work together.",
   "provider": {
     "name": "hybroai",
     "url": "https://github.com/hybroai"
@@ -10,6 +10,7 @@
   "category": "code-generation",
   "tags": [
     "agent-orchestration",
+    "agentic-robots",
     "ai",
     "ai-agents",
     "claude-code",
@@ -17,8 +18,7 @@
     "crewai",
     "deepseek-harness",
     "generative-ai",
-    "harness-engineering",
-    "hermes-agent"
+    "harness-engineering"
   ],
   "framework": "langgraph",
   "language": "python",
@@ -34,7 +34,7 @@
     "python"
   ],
   "githubStars": 20,
-  "lastUpdated": "2026-11-15",
+  "lastUpdated": "2026-11-22",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

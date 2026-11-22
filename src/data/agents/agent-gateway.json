@@ -17,12 +17,12 @@
     "polymarket",
     "x402",
     "a2a-mcp",
+    "a2a-protocol",
     "agent-communication",
     "agent-gateway",
     "agent-interoperability",
     "agent-skills",
     "agent-to-agent",
-    "agent2agent",
     "agentic-ai"
   ],
   "framework": "custom",

@@ -1,0 +1,39 @@
+{
+  "slug": "a2a-capability-plan-cache",
+  "name": "A2A Capability Plan Cache",
+  "description": "Capability-aware plan caching for A2A multi-agent DAGs: demand signatures, Agent Card diffs, dependency-aware impact analysis, and incremental replanning.",
+  "provider": {
+    "name": "theme802014-spec",
+    "url": "https://github.com/theme802014-spec"
+  },
+  "repository": "https://github.com/theme802014-spec/a2a-capability-plan-cache",
+  "category": "enterprise",
+  "tags": [
+    "agent-card",
+    "agent-workflow",
+    "dag",
+    "incremental-replanning",
+    "llm-agents",
+    "multi-agent-systems",
+    "plan-caching",
+    "python",
+    "workflow-orchestration"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-11-17",
+  "official": false,
+  "selfHosted": true,
+  "license": "NOASSERTION"
+}

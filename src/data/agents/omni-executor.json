@@ -1,0 +1,36 @@
+{
+  "slug": "omni-executor",
+  "name": "Omni Executor",
+  "description": "OmniExecutor Agent: autonomous coding agent, hierarchical team orchestrator, self-healing browser engine and MCP / A2A harness",
+  "provider": {
+    "name": "juan3861",
+    "url": "https://github.com/juan3861"
+  },
+  "repository": "https://github.com/juan3861/omni-executor",
+  "category": "orchestration",
+  "tags": [
+    "agent-harness",
+    "agent-orchestrator",
+    "autonomous-agent",
+    "browser-automation",
+    "coding-agent",
+    "mcp-agent"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-11-22",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

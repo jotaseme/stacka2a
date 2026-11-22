@@ -1,7 +1,7 @@
 {
   "slug": "a2acode",
   "name": "A2acode",
-  "description": "Serve any ACP coding agent — Claude Code, Gemini CLI, Codex — over the A2A protocol, with tool progress, file diffs, and permission prompts preserved.",
+  "description": "Serve any ACP coding agent — Claude Code, Codex, opencode — over the A2A protocol, with tool progress, file diffs, and permission prompts preserved.",
   "provider": {
     "name": "kanywst",
     "url": "https://github.com/kanywst"
@@ -32,8 +32,8 @@
   "sdks": [
     "python"
   ],
-  "githubStars": 13,
-  "lastUpdated": "2026-11-14",
+  "githubStars": 14,
+  "lastUpdated": "2026-11-21",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

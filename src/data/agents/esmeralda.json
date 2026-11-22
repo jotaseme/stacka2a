@@ -1,0 +1,41 @@
+{
+  "slug": "esmeralda",
+  "name": "Esmeralda",
+  "description": "Open-source blueprint for a governed multi-agent platform on Google Cloud: ADK and A2A agents on Agent Runtime, private MCP tool servers, Agent Gateway, Agent Identity and Agent Registry, optional Model Armor, Apigee token quotas, and per-team chargeback. Terraform/Terragrunt, plus an esmeralda CLI and MCP server.",
+  "provider": {
+    "name": "google",
+    "url": "https://github.com/google"
+  },
+  "repository": "https://github.com/google/esmeralda",
+  "category": "enterprise",
+  "tags": [
+    "adk",
+    "agent-development-kit",
+    "agent-gateway",
+    "agent-registry",
+    "agent-runtime",
+    "ai-agents",
+    "ai-governance",
+    "apigee",
+    "finops",
+    "gemini-enterprise-agent-platform"
+  ],
+  "framework": "google-adk",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://google.github.io/esmeralda/",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 30,
+  "lastUpdated": "2026-11-20",
+  "official": true,
+  "selfHosted": true,
+  "license": "Apache-2.0"
+}
