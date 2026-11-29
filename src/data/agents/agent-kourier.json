@@ -1,25 +1,24 @@
 {
   "slug": "agent-kourier",
   "name": "Agent Kourier",
-  "description": "Write the agent, not the chat integration. Kubernetes-native broker between Slack and streaming A2A AI agents (kagent, Google AX): threaded sessions, alert investigations, restart recovery.",
+  "description": "Kubernetes-native broker between Slack and streaming A2A agents (kagent or your own), one session per thread: streamed replies, questions and approvals, alert investigations, restart recovery. Experimental: Microsoft Teams, GitHub/Jira webhooks, Claude Managed Agents and Google AX add-ons.",
   "provider": {
     "name": "agentkourier",
     "url": "https://github.com/agentkourier"
   },
   "repository": "https://github.com/agentkourier/agent-kourier",
-  "category": "infrastructure",
+  "category": "code-generation",
   "tags": [
-    "agent2agent",
-    "agentic-ai",
+    "a2a-client",
     "ai-agents",
-    "ai-sre",
-    "aiops",
-    "alertmanager",
     "chatops",
-    "golang",
-    "helm-chart",
-    "incident-response",
-    "a2a-protocol"
+    "claude-managed-agents",
+    "kagent",
+    "kubernetes",
+    "microsoft-teams",
+    "slack",
+    "slack-bot",
+    "webhooks"
   ],
   "framework": "custom",
   "language": "go",
@@ -35,7 +34,7 @@
     "go"
   ],
   "githubStars": 5,
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-11-29",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

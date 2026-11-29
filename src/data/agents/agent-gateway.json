@@ -1,21 +1,14 @@
 {
   "slug": "agent-gateway",
   "name": "Agent Gateway",
-  "description": "APIPOOL — Intelligent API marketplace for AI agents. 4-pillar scoring: self-learning, predictive, anomaly detection, contextual understanding.",
+  "description": "What an agent gateway is, how it governs agent-to-agent (A2A) traffic with Agent Cards, access control, and tracing, and how it differs from MCP and LLM gateways.",
   "provider": {
-    "name": "exhuman777",
-    "url": "https://github.com/exhuman777"
+    "name": "ai-gateways",
+    "url": "https://github.com/ai-gateways"
   },
-  "repository": "https://github.com/exhuman777/agent-gateway",
-  "category": "general",
+  "repository": "https://github.com/ai-gateways/agent-gateway",
+  "category": "security",
   "tags": [
-    "ai-agents",
-    "api-marketplace",
-    "erc-8004",
-    "intelligent-routing",
-    "mcp",
-    "polymarket",
-    "x402",
     "a2a-mcp",
     "a2a-protocol",
     "agent-communication",
@@ -23,10 +16,12 @@
     "agent-interoperability",
     "agent-skills",
     "agent-to-agent",
-    "agentic-ai"
+    "agentic-ai",
+    "agents",
+    "ai-agent"
   ],
   "framework": "custom",
-  "language": "typescript",
+  "language": "unknown",
   "skills": [],
   "capabilities": {
     "streaming": false,
@@ -34,12 +29,12 @@
     "multiTurn": false
   },
   "authType": "none",
-  "endpointUrl": "https://agent-gateway-zeta.vercel.app",
   "sdks": [
+    "python",
     "typescript"
   ],
   "githubStars": 0,
-  "lastUpdated": "2026-11-11",
+  "lastUpdated": "2026-11-02",
   "official": false,
   "selfHosted": true,
   "license": "CC-BY-4.0"

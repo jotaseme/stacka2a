@@ -1,0 +1,34 @@
+{
+  "slug": "sanhedrin",
+  "name": "Sanhedrin",
+  "description": "A2A Protocol Multi-Agent Coordination System - The Council of AI Agents",
+  "provider": {
+    "name": "consigcody94",
+    "url": "https://github.com/consigcody94"
+  },
+  "repository": "https://github.com/consigcody94/sanhedrin",
+  "category": "orchestration",
+  "tags": [
+    "ai-agents",
+    "llm",
+    "multi-agent",
+    "python"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 2,
+  "lastUpdated": "2026-06-22",
+  "official": false,
+  "selfHosted": true,
+  "license": "Apache-2.0"
+}

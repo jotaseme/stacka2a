@@ -1,7 +1,7 @@
 {
   "slug": "adk-gas",
   "name": "Adk Gas",
-  "description": "GASADK: Agent Development Kit for Google Apps Script. Build AI agents with Gemini API, MCP, A2A, Agent Skills, Human-in-the-Loop (HITL) suspension/resumption, token quota safeguards, and dynamic Google API MCP servers.",
+  "description": "GASADK: Agent Development Kit for Google Apps Script. Build AI agents with Gemini 4 Hydrogen, official Google Workspace MCP servers (Streamable HTTP), Hybrid Direct Mode, A2A, Agent Skills, HITL chunked persistence, and token quota safeguards.",
   "provider": {
     "name": "tanaikech",
     "url": "https://github.com/tanaikech"
@@ -14,11 +14,11 @@
     "agent-skills",
     "agentic-ai",
     "ai-agents",
+    "gemini-4",
     "gemini-api",
     "google-api-mcp",
     "google-apps-script",
-    "google-workspace",
-    "hitl"
+    "google-workspace"
   ],
   "framework": "google-adk",
   "language": "typescript",
@@ -34,7 +34,7 @@
     "typescript"
   ],
   "githubStars": 12,
-  "lastUpdated": "2026-06-24",
+  "lastUpdated": "2026-11-27",
   "official": false,
   "selfHosted": true,
   "license": "MIT"

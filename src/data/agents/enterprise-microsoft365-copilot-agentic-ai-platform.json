@@ -1,0 +1,40 @@
+{
+  "slug": "enterprise-microsoft365-copilot-agentic-ai-platform",
+  "name": "Enterprise Microsoft365 Copilot Agentic Ai Platform",
+  "description": "Enterprise Microsoft 365, Copilot and Agentic AI transformation platform integrating governed agents, Dynamics 365, Power Platform, MCP, A2A, security and business value assurance.",
+  "provider": {
+    "name": "Ibraheemolasupogit",
+    "url": "https://github.com/Ibraheemolasupogit"
+  },
+  "repository": "https://github.com/Ibraheemolasupogit/enterprise-microsoft365-copilot-agentic-ai-platform",
+  "category": "enterprise",
+  "tags": [
+    "agentic-ai",
+    "ai-agents",
+    "ai-governance",
+    "cloud-solution-architect",
+    "copilot-studio",
+    "digital-transformation",
+    "dynamics-365",
+    "enterprise-architecture",
+    "microsoft-365",
+    "microsoft-copilot"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-11-28",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

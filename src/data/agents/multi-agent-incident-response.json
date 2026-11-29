@@ -1,0 +1,36 @@
+{
+  "slug": "multi-agent-incident-response",
+  "name": "Multi Agent Incident Response",
+  "description": "Multi-agent on-call system: LLM specialist agents over the A2A protocol, an expected-loss planner, guardrails and experience memory",
+  "provider": {
+    "name": "ravindu374",
+    "url": "https://github.com/ravindu374"
+  },
+  "repository": "https://github.com/ravindu374/multi-agent-incident-response",
+  "category": "orchestration",
+  "tags": [
+    "agentic-ai",
+    "incident-response",
+    "llm",
+    "multi-agent",
+    "ollama",
+    "python"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-11-27",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

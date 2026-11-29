@@ -1,0 +1,40 @@
+{
+  "slug": "blue-ice-project",
+  "name": "Blue Ice Project",
+  "description": "Local AI privacy gateway for coding agents with provider routing, native Anthropic/Gemini adapters, read-only MCP tools, and an optional A2A facade.",
+  "provider": {
+    "name": "EliisWilis",
+    "url": "https://github.com/EliisWilis"
+  },
+  "repository": "https://github.com/EliisWilis/blue-ice-project",
+  "category": "code-generation",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "anthropic",
+    "api-gateway",
+    "coding-agents",
+    "developer-tools",
+    "fastapi",
+    "gemini",
+    "llm",
+    "llm-gateway"
+  ],
+  "framework": "fastapi",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-11-28",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

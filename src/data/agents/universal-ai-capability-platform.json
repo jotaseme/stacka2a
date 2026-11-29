@@ -1,0 +1,41 @@
+{
+  "slug": "universal-ai-capability-platform",
+  "name": "Universal Ai Capability Platform",
+  "description": "Provider-neutral AI capability registry: discover, evaluate, route and execute AI tools across Hugging Face, MCP, OpenAPI and A2A. Immutable contracts, policy gates, knowledge graph + LLM-ready wiki.",
+  "provider": {
+    "name": "homgorn",
+    "url": "https://github.com/homgorn"
+  },
+  "repository": "https://github.com/homgorn/universal-ai-capability-platform",
+  "category": "code-generation",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "ai-infrastructure",
+    "ai-router",
+    "artificial-intelligence",
+    "capability-registry",
+    "developer-tools",
+    "fastapi",
+    "huggingface",
+    "knowledge-graph"
+  ],
+  "framework": "fastapi",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://uacp-site.rvcdax.workers.dev",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-11-28",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

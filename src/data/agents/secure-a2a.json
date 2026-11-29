@@ -1,0 +1,36 @@
+{
+  "slug": "secure-a2a",
+  "name": "Secure A2A",
+  "description": "Secure agent-to-agent (A2A) messaging between personal AI assistants: signed requests, human approval, prompt-injection containment. A skill for Claude or any AI coding tool, and a plain guide.",
+  "provider": {
+    "name": "ChristosTh",
+    "url": "https://github.com/ChristosTh"
+  },
+  "repository": "https://github.com/ChristosTh/secure-a2a",
+  "category": "conversational",
+  "tags": [
+    "a2a-communication",
+    "a2a-security",
+    "agent-skills",
+    "agent-to-agent",
+    "ai-agents",
+    "security"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-11-25",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

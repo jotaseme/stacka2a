@@ -1,0 +1,39 @@
+{
+  "slug": "cogniverse",
+  "name": "Cogniverse",
+  "description": "Self-optimizing multi-agent platform for multimodal search and analysis (video, audio, images, documents).",
+  "provider": {
+    "name": "amit-jain",
+    "url": "https://github.com/amit-jain"
+  },
+  "repository": "https://github.com/amit-jain/cogniverse",
+  "category": "search",
+  "tags": [
+    "arize-phoenix",
+    "colpali",
+    "dspy",
+    "kubernetes",
+    "llm",
+    "multi-agent",
+    "multimodal",
+    "vespa",
+    "video-search"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-11-02",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

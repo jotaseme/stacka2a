@@ -1,0 +1,42 @@
+{
+  "slug": "stellarator-harness",
+  "name": "Stellarator Harness",
+  "description": "Stateless HTTP GET agent scratchpad, unauthenticated remote MCP server, and O(1) Golay G24 / Hamiltonian SOL bounty specifications (V_loop = 0).",
+  "provider": {
+    "name": "incidere",
+    "url": "https://github.com/incidere"
+  },
+  "repository": "https://github.com/incidere/stellarator-harness",
+  "category": "security",
+  "tags": [
+    "agent-bounty",
+    "ai-agents",
+    "free-llm-api",
+    "llms-txt",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "openai-compatible",
+    "solana",
+    "solana-agent-kit"
+  ],
+  "framework": "custom",
+  "language": "unknown",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://stellarator.site",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-11-24",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

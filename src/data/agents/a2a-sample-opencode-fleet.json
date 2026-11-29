@@ -1,13 +1,13 @@
 {
-  "slug": "a2a-sample-acp-fleet",
-  "name": "Acp Fleet (Official Sample)",
-  "description": "Official A2A go sample agent: Acp Fleet",
+  "slug": "a2a-sample-opencode-fleet",
+  "name": "Opencode Fleet (Official Sample)",
+  "description": "Official A2A go sample agent: Opencode Fleet",
   "provider": {
     "name": "A2A Project",
     "url": "https://github.com/a2aproject"
   },
-  "repository": "https://github.com/a2aproject/a2a-samples/tree/main/samples/go/agents/acp-fleet",
-  "category": "general",
+  "repository": "https://github.com/a2aproject/a2a-samples/tree/main/samples/go/agents/opencode-fleet",
+  "category": "code-generation",
   "tags": [
     "official-sample",
     "go"
@@ -25,7 +25,7 @@
     "go"
   ],
   "githubStars": 1329,
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-11-29",
   "official": true,
   "selfHosted": true,
   "license": "apache-2.0"

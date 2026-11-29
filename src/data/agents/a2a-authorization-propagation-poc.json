@@ -1,0 +1,41 @@
+{
+  "slug": "a2a-authorization-propagation-poc",
+  "name": "A2A Authorization Propagation Poc",
+  "description": "Research prototype for secure authorization propagation in multi-agent AI systems using the Agent2Agent (A2A) protocol. Master's thesis at NTNU (2026).",
+  "provider": {
+    "name": "GaDonn",
+    "url": "https://github.com/GaDonn"
+  },
+  "repository": "https://github.com/GaDonn/a2a-authorization-propagation-poc",
+  "category": "search",
+  "tags": [
+    "agent2agent",
+    "agentic-ai",
+    "ai-agents",
+    "ai-security",
+    "artificial-intelligence",
+    "authentication",
+    "authorization",
+    "cryptography",
+    "cybersecurity",
+    "delegation"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://arxiv.org/abs/2611.07050",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-11-26",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "openagentix",
+  "name": "Openagentix",
+  "description": "Open-source, Kubernetes-native control plane for AI agent governance: per-agent model keys and token budgets, MCP tool profiles, egress control, an A2A gate and an audit trail.",
+  "provider": {
+    "name": "openagentix",
+    "url": "https://github.com/openagentix"
+  },
+  "repository": "https://github.com/openagentix/openagentix",
+  "category": "infrastructure",
+  "tags": [
+    "agent-governance",
+    "agentic-ai",
+    "ai-agents",
+    "ai-gateway",
+    "ai-governance",
+    "cloud-native",
+    "control-plane",
+    "gitops",
+    "helm",
+    "kubernetes"
+  ],
+  "framework": "custom",
+  "language": "go",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://openagentix.github.io/openagentix/",
+  "sdks": [
+    "go"
+  ],
+  "githubStars": 2,
+  "lastUpdated": "2026-11-29",
+  "official": false,
+  "selfHosted": true,
+  "license": "Apache-2.0"
+}

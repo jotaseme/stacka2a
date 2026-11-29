@@ -9,7 +9,7 @@
   "repository": "https://github.com/praveendias1180/a2a-laravel-starter",
   "category": "general",
   "tags": [
-    "a2a-protocol",
+    "agent2agent",
     "ai-agents",
     "laravel",
     "laravel-starter",
@@ -32,7 +32,7 @@
     "typescript"
   ],
   "githubStars": 0,
-  "lastUpdated": "2026-11-18",
+  "lastUpdated": "2026-11-25",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"
