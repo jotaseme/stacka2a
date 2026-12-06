@@ -1,7 +1,7 @@
 {
   "slug": "a2a-php",
   "name": "A2A Php",
-  "description": "A2A PHP SDK - PHP implementation of the AI A2A (Agent-to-Agent) Protocol (A2A v0.3.0)",
+  "description": "A2A PHP SDK - PHP implementation of the AI A2A (Agent2Agent) Protocol (A2A v0.3.0)",
   "provider": {
     "name": "andreibesleaga",
     "url": "https://github.com/andreibesleaga"

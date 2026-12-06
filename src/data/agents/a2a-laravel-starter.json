@@ -15,7 +15,8 @@
     "laravel-starter",
     "php",
     "starter",
-    "template"
+    "template",
+    "a2a-protocol"
   ],
   "framework": "custom",
   "language": "unknown",

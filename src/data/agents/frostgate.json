@@ -1,12 +1,12 @@
 {
-  "slug": "blue-ice-project",
-  "name": "Blue Ice Project",
-  "description": "Local AI privacy gateway for coding agents with provider routing, native Anthropic/Gemini adapters, read-only MCP tools, and an optional A2A facade.",
+  "slug": "frostgate",
+  "name": "Frostgate",
+  "description": "Local AI gateway for coding agents with configurable checks to help reduce accidental data exposure.",
   "provider": {
     "name": "EliisWilis",
     "url": "https://github.com/EliisWilis"
   },
-  "repository": "https://github.com/EliisWilis/blue-ice-project",
+  "repository": "https://github.com/EliisWilis/Frostgate",
   "category": "code-generation",
   "tags": [
     "ai",
@@ -33,8 +33,8 @@
     "python"
   ],
   "githubStars": 1,
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-12-06",
   "official": false,
   "selfHosted": true,
-  "license": "MIT"
+  "license": "Apache-2.0"
 }

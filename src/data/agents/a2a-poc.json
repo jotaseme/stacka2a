@@ -1,7 +1,7 @@
 {
   "slug": "a2a-poc",
   "name": "A2A Poc",
-  "description": "A clean reference implementation of the Agent-to-Agent (A2A) protocol: specialized AI agents that discover each other and collaborate over JSON-RPC 2.0. Python · FastAPI · Pydantic.",
+  "description": "Reference implementation of the Agent-to-Agent (A2A) protocol for interoperable AI agents using JSON-RPC 2.0, Python, FastAPI, and Pydantic.",
   "provider": {
     "name": "rrahimi-uci",
     "url": "https://github.com/rrahimi-uci"
@@ -13,14 +13,14 @@
     "agent-interoperability",
     "agent-to-agent",
     "ai-agents",
-    "autogen",
     "fastapi",
     "json-rpc",
     "llm",
     "multi-agent-systems",
-    "pydantic"
+    "pydantic",
+    "python"
   ],
-  "framework": "autogen",
+  "framework": "fastapi",
   "language": "python",
   "skills": [],
   "capabilities": {

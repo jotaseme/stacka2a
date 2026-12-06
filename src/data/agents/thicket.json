@@ -1,0 +1,37 @@
+{
+  "slug": "thicket",
+  "name": "Thicket",
+  "description": "An agent on every system I operate — A2A fleet with Slack as the first bridge",
+  "provider": {
+    "name": "steading-ai",
+    "url": "https://github.com/steading-ai"
+  },
+  "repository": "https://github.com/steading-ai/thicket",
+  "category": "code-generation",
+  "tags": [
+    "ai-agents",
+    "claude-code",
+    "dormant",
+    "fleet-management",
+    "multi-agent",
+    "slack-bot",
+    "tailscale"
+  ],
+  "framework": "custom",
+  "language": "typescript",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "typescript"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-12-06",
+  "official": false,
+  "selfHosted": true,
+  "license": "ISC"
+}

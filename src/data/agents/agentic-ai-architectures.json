@@ -1,0 +1,42 @@
+{
+  "slug": "agentic-ai-architectures",
+  "name": "Agentic Ai Architectures",
+  "description": "Companion code for the book \"Agentic AI Architectures: Multi-Agent System Patterns with TypeScript\" by Andrei N. Besleaga (Wiley, 2026). main = the printed code; updates = patched, current code.",
+  "provider": {
+    "name": "andreibesleaga",
+    "url": "https://github.com/andreibesleaga"
+  },
+  "repository": "https://github.com/andreibesleaga/agentic-ai-architectures",
+  "category": "code-generation",
+  "tags": [
+    "agentic-ai",
+    "ai-agents",
+    "book-companion",
+    "design-patterns",
+    "langgraph",
+    "llm",
+    "model-context-protocol",
+    "multi-agent-systems",
+    "openrouter",
+    "typescript"
+  ],
+  "framework": "langgraph",
+  "language": "typescript",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://agenticaiarchitectures.com",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-12-06",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

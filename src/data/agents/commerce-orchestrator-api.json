@@ -1,0 +1,42 @@
+{
+  "slug": "commerce-orchestrator-api",
+  "name": "Commerce Orchestrator API",
+  "description": "Open-source Rust middleware that lets AI shopping agents check out against your existing catalog, pricing, tax and payment APIs. Speaks UCP, ACP, A2A, MCP, AP2 and MPP.",
+  "provider": {
+    "name": "AncientiCe",
+    "url": "https://github.com/AncientiCe"
+  },
+  "repository": "https://github.com/AncientiCe/commerce-orchestrator-api",
+  "category": "infrastructure",
+  "tags": [
+    "acp",
+    "agentic-ai",
+    "agentic-commerce",
+    "ai-agents",
+    "ap2",
+    "axum",
+    "checkout",
+    "commerce",
+    "ecommerce",
+    "http-signatures"
+  ],
+  "framework": "custom",
+  "language": "rust",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://ancientice.github.io/commerce-orchestrator-api/",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 3,
+  "lastUpdated": "2026-12-01",
+  "official": false,
+  "selfHosted": true,
+  "license": "Apache-2.0"
+}

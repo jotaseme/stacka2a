@@ -1,0 +1,37 @@
+{
+  "slug": "a2a-mcp-adk-integration",
+  "name": "A2A MCP ADK Integration",
+  "description": "Convert a Google ADK agent with Firecrawl MCP tools into an A2A service, plus an orchestrator that discovers and calls it",
+  "provider": {
+    "name": "Ashwinikumar1",
+    "url": "https://github.com/Ashwinikumar1"
+  },
+  "repository": "https://github.com/Ashwinikumar1/A2A-MCP-ADK-Integration",
+  "category": "search",
+  "tags": [
+    "ai-agents",
+    "gemini",
+    "google-adk",
+    "google-cloud",
+    "mcp",
+    "multi-agent"
+  ],
+  "framework": "google-adk",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://cloud.google.com/blog/products/ai-machine-learning/unlock-ai-agent-collaboration-convert-adk-agents-for-a2a",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 9,
+  "lastUpdated": "2026-12-05",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

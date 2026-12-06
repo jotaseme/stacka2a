@@ -1,0 +1,41 @@
+{
+  "slug": "scanneragent",
+  "name": "ScannerAgent",
+  "description": "Guard-railed web security scanner: DAST + JavaScript SAST, optional Python source-code SAST, with a LangGraph agent, MCP and A2A servers. Sandboxed, scope-locked, audited reports. Authorized targets only.",
+  "provider": {
+    "name": "PriyojitComputerVision",
+    "url": "https://github.com/PriyojitComputerVision"
+  },
+  "repository": "https://github.com/PriyojitComputerVision/ScannerAgent",
+  "category": "code-generation",
+  "tags": [
+    "ai-agents-security",
+    "appsec",
+    "codeql",
+    "dast",
+    "devsecops",
+    "fastapi",
+    "langchain-agent",
+    "langchain-tools",
+    "langgraph",
+    "llm-evaluation"
+  ],
+  "framework": "langgraph",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://pypi.org/project/pentest-agent/",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 4,
+  "lastUpdated": "2026-12-05",
+  "official": false,
+  "selfHosted": true,
+  "license": "Apache-2.0"
+}

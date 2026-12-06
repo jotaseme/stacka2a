@@ -1,0 +1,35 @@
+{
+  "slug": "hotline",
+  "name": "Hotline",
+  "description": "An A2A and MCP hub that bridges interactive coding agents with cluster and remote agentic backends.",
+  "provider": {
+    "name": "kubed-io",
+    "url": "https://github.com/kubed-io"
+  },
+  "repository": "https://github.com/kubed-io/hotline",
+  "category": "general",
+  "tags": [
+    "a2a-mcp",
+    "a2a-server",
+    "mcp",
+    "mcp-server"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://github.com/kubed-io/hotline/wiki",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-12-06",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

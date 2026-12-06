@@ -1,0 +1,39 @@
+{
+  "slug": "aaifcc-github-io",
+  "name": "Aaifcc.Github.Io",
+  "description": "AAIF 中文社区 | AAIF Chinese Community | aaif.cc",
+  "provider": {
+    "name": "aaifcc",
+    "url": "https://github.com/aaifcc"
+  },
+  "repository": "https://github.com/aaifcc/aaifcc.github.io",
+  "category": "code-generation",
+  "tags": [
+    "aaif",
+    "agent",
+    "agentic-ai",
+    "chinese",
+    "community",
+    "llm",
+    "mcp"
+  ],
+  "framework": "custom",
+  "language": "unknown",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://aaif.cc/",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-12-01",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

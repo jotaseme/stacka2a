@@ -21,7 +21,7 @@
     "multi-agent-systems"
   ],
   "framework": "fastapi",
-  "language": "unknown",
+  "language": "python",
   "skills": [],
   "capabilities": {
     "streaming": false,
@@ -30,11 +30,10 @@
   },
   "authType": "none",
   "sdks": [
-    "python",
-    "typescript"
+    "python"
   ],
   "githubStars": 0,
-  "lastUpdated": "2026-11-18",
+  "lastUpdated": "2026-12-01",
   "official": false,
   "selfHosted": true,
   "license": "unknown"

@@ -1,0 +1,39 @@
+{
+  "slug": "devfest-munich-2026-a2a",
+  "name": "DevFest Munich 2026 A2A",
+  "description": "DevFest Munich 2026 demo: a LangGraph agent on Azure, a Microsoft Foundry agent, and a Google ADK agent on Vertex AI Agent Engine working together over the Agent2Agent (A2A) protocol.",
+  "provider": {
+    "name": "ChristinaPa",
+    "url": "https://github.com/ChristinaPa"
+  },
+  "repository": "https://github.com/ChristinaPa/DevFest-Munich-2026-A2A",
+  "category": "orchestration",
+  "tags": [
+    "ai-agents",
+    "azure-container-apps",
+    "devfest",
+    "google-adk",
+    "langgraph",
+    "microsoft-foundry",
+    "multi-agent",
+    "vertex-ai"
+  ],
+  "framework": "google-adk",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://devfestmunich.de",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 3,
+  "lastUpdated": "2026-12-05",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

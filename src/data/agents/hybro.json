@@ -9,8 +9,6 @@
   "repository": "https://github.com/hybroai/hybro",
   "category": "code-generation",
   "tags": [
-    "agent-orchestration",
-    "agentic-robots",
     "ai",
     "ai-agents",
     "claude-code",
@@ -18,7 +16,9 @@
     "crewai",
     "deepseek-harness",
     "generative-ai",
-    "harness-engineering"
+    "harness-engineering",
+    "hermes-agent",
+    "langchain"
   ],
   "framework": "langgraph",
   "language": "python",
@@ -33,8 +33,8 @@
   "sdks": [
     "python"
   ],
-  "githubStars": 20,
-  "lastUpdated": "2026-11-29",
+  "githubStars": 26,
+  "lastUpdated": "2026-12-06",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

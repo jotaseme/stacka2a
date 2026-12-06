@@ -15,6 +15,7 @@
     "ai-agents",
     "ai-network",
     "ed25519",
+    "gemini-cli-extension",
     "mcp",
     "multi-agent",
     "permissionless"
@@ -34,7 +35,7 @@
     "typescript"
   ],
   "githubStars": 2,
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-06",
   "official": false,
   "selfHosted": true,
   "license": "MIT"

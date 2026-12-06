@@ -1,0 +1,40 @@
+{
+  "slug": "inventory-planning-agent",
+  "name": "Inventory Planning Agent",
+  "description": "Inventory planning agent in three runnable steps: nine versions from one prompt to a guarded, traced agent; a FastAPI + Postgres service on Google Cloud Run with a private backend and guardrails; and three agents that cooperate over an A2A-style protocol (LangChain, LangGraph, gpt-oss).",
+  "provider": {
+    "name": "VinayakMokashi",
+    "url": "https://github.com/VinayakMokashi"
+  },
+  "repository": "https://github.com/VinayakMokashi/inventory-planning-agent",
+  "category": "data-analytics",
+  "tags": [
+    "ai-agents",
+    "cloud-run",
+    "docker",
+    "fastapi",
+    "google-cloud",
+    "gradio",
+    "guardrails",
+    "inventory-management",
+    "langchain",
+    "langgraph"
+  ],
+  "framework": "langgraph",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-12-03",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

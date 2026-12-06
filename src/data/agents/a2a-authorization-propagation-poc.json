@@ -18,7 +18,8 @@
     "authorization",
     "cryptography",
     "cybersecurity",
-    "delegation"
+    "delegation",
+    "a2a-protocol"
   ],
   "framework": "custom",
   "language": "python",

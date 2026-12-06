@@ -9,7 +9,9 @@
   "repository": "https://github.com/prassanna-ravishankar/a2a-registry",
   "category": "orchestration",
   "tags": [
-    "multi-agent-systems"
+    "multi-agent-systems",
+    "agents",
+    "typescript"
   ],
   "framework": "custom",
   "language": "python",
@@ -24,8 +26,8 @@
   "sdks": [
     "python"
   ],
-  "githubStars": 27,
-  "lastUpdated": "2026-11-28",
+  "githubStars": 28,
+  "lastUpdated": "2026-12-05",
   "official": false,
   "selfHosted": true,
   "license": "MIT"

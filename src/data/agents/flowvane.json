@@ -1,12 +1,12 @@
 {
-  "slug": "apflow",
-  "name": "Apflow",
+  "slug": "flowvane",
+  "name": "Flowvane",
   "description": "**AI-Perceivable Distributed Orchestration**  apflow is a distributed task orchestration engine where every capability is AI-perceivable — discoverable, understandable, and invocable by AI agents through the apcore module standard.",
   "provider": {
-    "name": "aiperceivable",
-    "url": "https://github.com/aiperceivable"
+    "name": "apstack",
+    "url": "https://github.com/apstack"
   },
-  "repository": "https://github.com/aiperceivable/apflow",
+  "repository": "https://github.com/apstack/flowvane",
   "category": "enterprise",
   "tags": [
     "agent-framework",
@@ -29,12 +29,12 @@
     "multiTurn": false
   },
   "authType": "none",
-  "endpointUrl": "https://www.aiperceivable.com/products/apflow/",
+  "endpointUrl": "https://www.apstack.org/products/apflow/",
   "sdks": [
     "python"
   ],
   "githubStars": 42,
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-12-05",
   "official": false,
   "selfHosted": true,
   "license": "NOASSERTION"
