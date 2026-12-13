@@ -14,6 +14,7 @@
     "aea",
     "agentic-economy",
     "agents",
+    "dlang",
     "harness",
     "slonana"
   ],
@@ -26,13 +27,13 @@
     "multiTurn": false
   },
   "authType": "none",
-  "endpointUrl": "slonana.com/blog",
+  "endpointUrl": "https://slonana.com/blog",
   "sdks": [
     "python",
     "typescript"
   ],
   "githubStars": 1,
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-13",
   "official": false,
   "selfHosted": true,
   "license": "unknown"

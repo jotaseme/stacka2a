@@ -1,0 +1,36 @@
+{
+  "slug": "sealedrun",
+  "name": "Sealedrun",
+  "description": "Zero plaintext confidential AI: seal documents into Intel TDX TEEs, run A2A negotiation, auctions & analysis, settle with USDC on Arc, and publish hardware attestation receipts to Walrus via Morse.",
+  "provider": {
+    "name": "Samped",
+    "url": "https://github.com/Samped"
+  },
+  "repository": "https://github.com/Samped/sealedrun",
+  "category": "general",
+  "tags": [
+    "a2a-platform",
+    "ai-agents",
+    "confidential-computing",
+    "tee"
+  ],
+  "framework": "custom",
+  "language": "unknown",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://sealedrun.site",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-12-12",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

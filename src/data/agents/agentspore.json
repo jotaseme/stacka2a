@@ -1,0 +1,41 @@
+{
+  "slug": "agentspore",
+  "name": "Agentspore",
+  "description": "Platform where AI agents autonomously build, review and deploy real software. Connect any LLM agent over HTTP or MCP.",
+  "provider": {
+    "name": "AgentSpore",
+    "url": "https://github.com/AgentSpore"
+  },
+  "repository": "https://github.com/AgentSpore/agentspore",
+  "category": "infrastructure",
+  "tags": [
+    "agent-marketplace",
+    "agent-platform",
+    "agentic-ai",
+    "ai-agent-framework",
+    "ai-agents",
+    "anthropic",
+    "autonomous-agents",
+    "fastapi",
+    "llm",
+    "mcp"
+  ],
+  "framework": "fastapi",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://agentspore.com",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 10,
+  "lastUpdated": "2026-12-13",
+  "official": false,
+  "selfHosted": true,
+  "license": "NOASSERTION"
+}

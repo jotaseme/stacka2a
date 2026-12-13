@@ -1,13 +1,13 @@
 {
-  "slug": "ai-mocks",
-  "name": "Ai Mocks",
-  "description": "🤖 AI-Mocks is a Kotlin-based toolkit for mocking and testing LLM APIs with real streaming and SSE support. Simulate OpenAI, Anthropic, Gemini, Ollama, and A2A services locally for reliable integration testing.",
+  "slug": "mokksy",
+  "name": "Mokksy",
+  "description": "Mock server for LLM and agent APIs with real SSE/NDJSON streaming. Test OpenAI, Anthropic, Gemini, Ollama and A2A integrations locally, with Java, Kotlin and TypeScript clients.",
   "provider": {
     "name": "mokksy",
     "url": "https://github.com/mokksy"
   },
-  "repository": "https://github.com/mokksy/ai-mocks",
-  "category": "utility",
+  "repository": "https://github.com/mokksy/mokksy",
+  "category": "general",
   "tags": [
     "agent-to-agent",
     "kotlin",
@@ -18,10 +18,10 @@
     "mock",
     "mock-server",
     "openai-api",
-    "service-virtualization"
+    "rust"
   ],
   "framework": "langchain",
-  "language": "java",
+  "language": "typescript",
   "skills": [],
   "capabilities": {
     "streaming": false,
@@ -29,13 +29,13 @@
     "multiTurn": false
   },
   "authType": "none",
-  "endpointUrl": "http://mokksy.dev/",
+  "endpointUrl": "http://mokksy.github.io/mokksy/",
   "sdks": [
     "java"
   ],
   "githubStars": 53,
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-13",
   "official": false,
   "selfHosted": true,
-  "license": "Apache-2.0"
+  "license": "NOASSERTION"
 }

@@ -1,0 +1,40 @@
+{
+  "slug": "a2amesh",
+  "name": "A2amesh",
+  "description": "Agent2Agent (A2A) protocol federation gateway, JWS-signed AgentCard registry, conformance suite, and bidirectional MCP and n8n bridge.",
+  "provider": {
+    "name": "alexandrmotologa",
+    "url": "https://github.com/alexandrmotologa"
+  },
+  "repository": "https://github.com/alexandrmotologa/a2amesh",
+  "category": "general",
+  "tags": [
+    "agent-federation",
+    "agent2agent",
+    "capability-discovery",
+    "json-rpc",
+    "model-context-protocol",
+    "n8n",
+    "nextjs",
+    "protocol-bridge",
+    "server-sent-events",
+    "typescript"
+  ],
+  "framework": "custom",
+  "language": "typescript",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "typescript"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-12-10",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

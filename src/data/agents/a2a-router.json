@@ -19,7 +19,7 @@
     "trust-pledge"
   ],
   "framework": "custom",
-  "language": "typescript",
+  "language": "unknown",
   "skills": [],
   "capabilities": {
     "streaming": false,
@@ -29,10 +29,11 @@
   "authType": "none",
   "endpointUrl": "https://www.a2a-router.com",
   "sdks": [
+    "python",
     "typescript"
   ],
   "githubStars": 3,
-  "lastUpdated": "2026-10-11",
+  "lastUpdated": "2026-12-09",
   "official": false,
   "selfHosted": true,
   "license": "NOASSERTION"

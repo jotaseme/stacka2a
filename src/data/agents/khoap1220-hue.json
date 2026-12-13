@@ -1,13 +1,13 @@
 {
   "slug": "khoap1220-hue",
   "name": "Khoap1220 Hue",
-  "description": "Khoa Phan (khoaphan.dev) — Polyglot Systems, A2A v1.0.1 & Custom MCP Architect (Rust • Go • TS • Python) | 32+ Merged PRs & 12 Official MCP Servers",
+  "description": "Khoa Phan (khoaphan.dev) — Systems, AI/MCP Security & Post-Quantum Protocol Engineer (Rust · Go · TS · Python) | 42+ Merged Upstream PRs & 12 Official MCP Servers",
   "provider": {
     "name": "khoap1220-hue",
     "url": "https://github.com/khoap1220-hue"
   },
   "repository": "https://github.com/khoap1220-hue/khoap1220-hue",
-  "category": "general",
+  "category": "security",
   "tags": [
     "golang",
     "mcp-server",
@@ -31,7 +31,7 @@
     "typescript"
   ],
   "githubStars": 0,
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-10",
   "official": false,
   "selfHosted": true,
   "license": "unknown"

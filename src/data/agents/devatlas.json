@@ -32,8 +32,8 @@
   "sdks": [
     "typescript"
   ],
-  "githubStars": 1,
-  "lastUpdated": "2026-12-06",
+  "githubStars": 20,
+  "lastUpdated": "2026-12-12",
   "official": false,
   "selfHosted": true,
   "license": "MIT"

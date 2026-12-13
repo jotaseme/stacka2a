@@ -1,7 +1,7 @@
 {
   "slug": "ziran",
   "name": "Ziran",
-  "description": "ZIRAN finds the vulnerabilities in AI agents that come from tools combining, not from any single prompt. Graph-based tool chain discovery, execution-level side-effect detection, multi-phase campaigns.",
+  "description": "Ziran (自然) finds the vulnerabilities in AI agents that come from tools combining, not from any single prompt. Graph-based tool chain discovery, execution-level side-effect detection, multi-phase campaigns.",
   "provider": {
     "name": "taoq-ai",
     "url": "https://github.com/taoq-ai"
@@ -33,8 +33,8 @@
   "sdks": [
     "python"
   ],
-  "githubStars": 12,
-  "lastUpdated": "2026-12-04",
+  "githubStars": 13,
+  "lastUpdated": "2026-12-11",
   "official": false,
   "selfHosted": true,
   "license": "NOASSERTION"

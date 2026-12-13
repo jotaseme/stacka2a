@@ -1,0 +1,40 @@
+{
+  "slug": "cloudevolution-os-self-improving-agentic-cloud-infrastructur",
+  "name": "CloudEvolution OS Self Improving Agentic Cloud Infrastructure For Google Cloud",
+  "description": "Self-improving agentic cloud infrastructure platform for Google Cloud, combining Gemini, AlphaEvolve integration, evolutionary optimization, distributed experimentation, GraphRAG, ADK, MCP, A2A and evidence-driven infrastructure cost, latency and reliability optimization.",
+  "provider": {
+    "name": "suhasagg",
+    "url": "https://github.com/suhasagg"
+  },
+  "repository": "https://github.com/suhasagg/CloudEvolution-OS-Self-Improving-Agentic-Cloud-Infrastructure-for-Google-Cloud",
+  "category": "infrastructure",
+  "tags": [
+    "agentic-ai",
+    "ai-agents",
+    "aiops",
+    "alphaevolve",
+    "autonomous-agents",
+    "cloud-infrastructure",
+    "cloud-optimization",
+    "distributed-systems",
+    "evolutionary-algorithms",
+    "finops"
+  ],
+  "framework": "google-adk",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-12-06",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

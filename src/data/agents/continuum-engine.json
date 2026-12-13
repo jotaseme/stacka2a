@@ -1,0 +1,40 @@
+{
+  "slug": "continuum-engine",
+  "name": "Continuum Engine",
+  "description": "Grounded real-time AI search & FinOps CLI/IDE kernel. Exposes live primary-source URLs and T_grounding token telemetry in terminal. $60 one-time Single-Seat Commercial License (800-request hard cap, zero free tier).",
+  "provider": {
+    "name": "individual-app-developers-cmck",
+    "url": "https://github.com/individual-app-developers-cmck"
+  },
+  "repository": "https://github.com/individual-app-developers-cmck/continuum-engine",
+  "category": "code-generation",
+  "tags": [
+    "agentic-ai",
+    "cli-tools",
+    "coding-agents",
+    "cursor",
+    "developer-tools",
+    "finops",
+    "gemini",
+    "grounding",
+    "llm-cost",
+    "llm-gateway"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-12-11",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

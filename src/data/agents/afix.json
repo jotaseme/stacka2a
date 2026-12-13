@@ -29,12 +29,13 @@
     "multiTurn": false
   },
   "authType": "none",
+  "endpointUrl": "https://ashaykubal.com/writing/afix-an-open-schema-for-cross-enterprise-agent-governance/",
   "sdks": [
     "python",
     "typescript"
   ],
   "githubStars": 1,
-  "lastUpdated": "2026-04-29",
+  "lastUpdated": "2026-12-10",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

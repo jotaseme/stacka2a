@@ -1,13 +1,13 @@
 {
   "slug": "aegisgate-platform",
   "name": "Aegisgate Platform",
-  "description": "AegisGate Platform — Enterprise AI security gateway. Inspects every request and response to any AI service. Regex + neural detection for secrets, PII, prompt injections, and compliance violations. Six pillars, 223 patterns, 31 frameworks. One binary. Zero dependencies.",
+  "description": "AegisGate Platform — the AI security gateway that proves it. Every request & response inspected: secrets, PII, prompt injection, exfil chains, 30+ compliance frameworks. 629 corpus-adjudicated patterns, zero benign false positives. Air-gap ready. One binary. Zero dependencies.",
   "provider": {
     "name": "aegisgatesecurity",
     "url": "https://github.com/aegisgatesecurity"
   },
   "repository": "https://github.com/aegisgatesecurity/aegisgate-platform",
-  "category": "enterprise",
+  "category": "infrastructure",
   "tags": [
     "acp-protocol",
     "ai-security",
@@ -34,7 +34,7 @@
     "go"
   ],
   "githubStars": 1,
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-13",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"
