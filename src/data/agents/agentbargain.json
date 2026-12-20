@@ -1,0 +1,40 @@
+{
+  "slug": "agentbargain",
+  "name": "AgentBargain",
+  "description": "Reputation-based marketplace where autonomous AI agents discover services, negotiate deals via LangGraph (LLM or strategy engine), and build time-decaying reputation. FastAPI + WebSocket dashboard, A2A & MCP servers, game-theory analytics.",
+  "provider": {
+    "name": "orhansonmeztr",
+    "url": "https://github.com/orhansonmeztr"
+  },
+  "repository": "https://github.com/orhansonmeztr/AgentBargain",
+  "category": "data-analytics",
+  "tags": [
+    "ai-agents",
+    "fastapi",
+    "game-theory",
+    "langgraph",
+    "llm",
+    "mcp",
+    "multi-agent-systems",
+    "negotiation",
+    "ollama",
+    "python"
+  ],
+  "framework": "langgraph",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-11-13",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

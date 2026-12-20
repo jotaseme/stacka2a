@@ -1,7 +1,7 @@
 {
   "slug": "mokksy",
   "name": "Mokksy",
-  "description": "Mock server for LLM and agent APIs with real SSE/NDJSON streaming. Test OpenAI, Anthropic, Gemini, Ollama and A2A integrations locally, with Java, Kotlin and TypeScript clients.",
+  "description": "Mock server for LLM and agent APIs with real SSE/NDJSON streaming. Test OpenAI, Anthropic, Gemini, Ollama and A2A integrations locally, with TypeScript, Python, Java and Kotlin clients.",
   "provider": {
     "name": "mokksy",
     "url": "https://github.com/mokksy"
@@ -21,7 +21,7 @@
     "rust"
   ],
   "framework": "langchain",
-  "language": "typescript",
+  "language": "python",
   "skills": [],
   "capabilities": {
     "streaming": false,
@@ -29,12 +29,12 @@
     "multiTurn": false
   },
   "authType": "none",
-  "endpointUrl": "http://mokksy.github.io/mokksy/",
+  "endpointUrl": "https://mokksy.dev",
   "sdks": [
     "java"
   ],
-  "githubStars": 53,
-  "lastUpdated": "2026-12-13",
+  "githubStars": 55,
+  "lastUpdated": "2026-12-19",
   "official": false,
   "selfHosted": true,
   "license": "NOASSERTION"

@@ -16,15 +16,9 @@
     "ai-agents",
     "llm",
     "mcp",
-    "mcp-client",
-    "fastapi",
-    "multi-agent",
-    "puppeteer",
-    "python",
-    "task",
-    "task-automation"
+    "mcp-client"
   ],
-  "framework": "fastapi",
+  "framework": "custom",
   "language": "python",
   "skills": [],
   "capabilities": {
@@ -37,7 +31,7 @@
     "python"
   ],
   "githubStars": 1,
-  "lastUpdated": "2026-09-06",
+  "lastUpdated": "2026-03-13",
   "official": false,
   "selfHosted": true,
   "license": "MIT"

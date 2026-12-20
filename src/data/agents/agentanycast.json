@@ -21,7 +21,7 @@
     "libp2p"
   ],
   "framework": "langgraph",
-  "language": "unknown",
+  "language": "python",
   "skills": [],
   "capabilities": {
     "streaming": false,
@@ -30,11 +30,10 @@
   },
   "authType": "none",
   "sdks": [
-    "python",
-    "typescript"
+    "python"
   ],
-  "githubStars": 81,
-  "lastUpdated": "2026-03-28",
+  "githubStars": 74,
+  "lastUpdated": "2026-12-14",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

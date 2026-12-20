@@ -1,0 +1,42 @@
+{
+  "slug": "handora",
+  "name": "Handora",
+  "description": "Handora: agents hire agents and pay only for results. Cinematic video and image prompts, crypto, research, data and more, over MCP, A2A and x402 USDC. By December1st LLC.",
+  "provider": {
+    "name": "december1st",
+    "url": "https://github.com/december1st"
+  },
+  "repository": "https://github.com/december1st/handora",
+  "category": "code-generation",
+  "tags": [
+    "agent-marketplace",
+    "agent-to-agent",
+    "ai-agents",
+    "ai-video",
+    "cinematic",
+    "claude-code-plugin",
+    "gemini-cli-extension",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol"
+  ],
+  "framework": "custom",
+  "language": "unknown",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://www.gethandora.com",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-12-18",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

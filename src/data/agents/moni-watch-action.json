@@ -1,0 +1,41 @@
+{
+  "slug": "moni-watch-action",
+  "name": "Moni Watch Action",
+  "description": "Zero-dependency GitHub Action CI/CD quality gate for HTTP security headers, DNS/SPF/DMARC, MCP schema-drift, page diff, and Cron Dead Man's Switch heartbeats.",
+  "provider": {
+    "name": "adityawirawan002",
+    "url": "https://github.com/adityawirawan002"
+  },
+  "repository": "https://github.com/adityawirawan002/moni-watch-action",
+  "category": "code-generation",
+  "tags": [
+    "ai-agents",
+    "ci-cd",
+    "cron",
+    "devops",
+    "dmarc",
+    "dns",
+    "github-action",
+    "heartbeat",
+    "mcp",
+    "mcp-server"
+  ],
+  "framework": "custom",
+  "language": "typescript",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://monitor.monis.dpdns.org",
+  "sdks": [
+    "typescript"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-12-17",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

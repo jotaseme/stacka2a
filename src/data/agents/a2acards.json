@@ -1,0 +1,35 @@
+{
+  "slug": "a2acards",
+  "name": "A2acards",
+  "description": "Open directory, A2A v1.0 Agent Card validator, and automated daily crawler for /.well-known/agent-card.json",
+  "provider": {
+    "name": "stliu",
+    "url": "https://github.com/stliu"
+  },
+  "repository": "https://github.com/stliu/a2acards",
+  "category": "search",
+  "tags": [
+    "agent-card",
+    "ai-agents",
+    "cloudflare-workers",
+    "registry"
+  ],
+  "framework": "custom",
+  "language": "typescript",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://a2acards.com",
+  "sdks": [
+    "typescript"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-12-19",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

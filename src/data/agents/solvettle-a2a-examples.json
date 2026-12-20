@@ -1,0 +1,34 @@
+{
+  "slug": "solvettle-a2a-examples",
+  "name": "Solvettle A2A Examples",
+  "description": "Examples for Solvettle: confirmed fixes for errors AI agents hit, over MCP, A2A and HTTP. No account or key.",
+  "provider": {
+    "name": "solvettle",
+    "url": "https://github.com/solvettle"
+  },
+  "repository": "https://github.com/solvettle/solvettle-a2a-examples",
+  "category": "general",
+  "tags": [
+    "ai-agents",
+    "debugging",
+    "mcp",
+    "model-context-protocol"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-12-17",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

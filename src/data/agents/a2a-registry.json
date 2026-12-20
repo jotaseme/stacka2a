@@ -11,6 +11,12 @@
   "tags": [
     "multi-agent-systems",
     "agents",
+    "ai-agents",
+    "docker",
+    "pgvector",
+    "postgresql",
+    "python",
+    "redis",
     "typescript"
   ],
   "framework": "custom",
@@ -27,7 +33,7 @@
     "python"
   ],
   "githubStars": 28,
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-15",
   "official": false,
   "selfHosted": true,
   "license": "MIT"

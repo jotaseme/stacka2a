@@ -1,0 +1,36 @@
+{
+  "slug": "google-adk-stateful-cloud-agents",
+  "name": "Google Adk Stateful Cloud Agents",
+  "description": "Progressive Google ADK engineering suite covering SQLite DatabaseSessionService memory, Tavily MCP REST APIs, and serverless Cloud Run deployment.",
+  "provider": {
+    "name": "Krish-AgenticDev",
+    "url": "https://github.com/Krish-AgenticDev"
+  },
+  "repository": "https://github.com/Krish-AgenticDev/google-adk-stateful-cloud-agents",
+  "category": "data-analytics",
+  "tags": [
+    "cloud-run",
+    "google-adk",
+    "mcp",
+    "statefulset",
+    "streamlit",
+    "vertex-ai"
+  ],
+  "framework": "google-adk",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-12-14",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

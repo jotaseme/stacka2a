@@ -1,0 +1,42 @@
+{
+  "slug": "barowatch-mcp",
+  "name": "Barowatch MCP",
+  "description": "Standalone web, API, and read-only Remote MCP server for 96-hour barometric pressure-drop velocity (d6h), migraine risk, AQHI, and fishing alerts (not an Apple Watch app).",
+  "provider": {
+    "name": "StoicEnso",
+    "url": "https://github.com/StoicEnso"
+  },
+  "repository": "https://github.com/StoicEnso/barowatch-mcp",
+  "category": "data-analytics",
+  "tags": [
+    "agent-card",
+    "agent-skills",
+    "ai-agents",
+    "atmospheric-pressure",
+    "barometer",
+    "barometric-pressure",
+    "fishing",
+    "health",
+    "ics-calendar",
+    "mcp"
+  ],
+  "framework": "custom",
+  "language": "unknown",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://barowatch.com/docs",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-12-20",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

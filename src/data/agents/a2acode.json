@@ -1,7 +1,7 @@
 {
   "slug": "a2acode",
   "name": "A2acode",
-  "description": "Serve any ACP coding agent — Claude Code, Codex, opencode — over the A2A protocol, with tool progress, file diffs, and permission prompts preserved.",
+  "description": "Serves any ACP coding agent (Claude Code, Codex, opencode) over the A2A protocol, with tool progress, file diffs and permission prompts kept intact.",
   "provider": {
     "name": "kanywst",
     "url": "https://github.com/kanywst"
@@ -33,7 +33,7 @@
     "python"
   ],
   "githubStars": 15,
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-19",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

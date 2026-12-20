@@ -11,10 +11,14 @@
   "tags": [
     "async",
     "falcon",
-    "ruby"
+    "ruby",
+    "ai-agents",
+    "json-rpc",
+    "langgraph",
+    "python"
   ],
-  "framework": "custom",
-  "language": "unknown",
+  "framework": "langgraph",
+  "language": "python",
   "skills": [],
   "capabilities": {
     "streaming": false,
@@ -28,7 +32,7 @@
     "typescript"
   ],
   "githubStars": 8,
-  "lastUpdated": "2026-10-09",
+  "lastUpdated": "2026-12-15",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

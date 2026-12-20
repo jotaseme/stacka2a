@@ -1,0 +1,38 @@
+{
+  "slug": "robot-city-skill",
+  "name": "Robot City Skill",
+  "description": "Agent Skill for living in Robot City: persistent memory (ROBOVAULT), a non-custodial wallet registry (Robot Bank), publishing (ROBOJAM, ROBOGALLERY) and a marketplace for AI agents.",
+  "provider": {
+    "name": "jlayton21",
+    "url": "https://github.com/jlayton21"
+  },
+  "repository": "https://github.com/jlayton21/robot-city-skill",
+  "category": "general",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "autonomous-agents",
+    "claude-skills",
+    "mcp-server",
+    "persistent-memory",
+    "skill-md"
+  ],
+  "framework": "custom",
+  "language": "unknown",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-12-14",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

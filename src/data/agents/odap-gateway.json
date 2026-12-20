@@ -1,7 +1,7 @@
 {
   "slug": "odap-gateway",
   "name": "Odap Gateway",
-  "description": "Reference implementation of the ODAP Five Musts for governed AI-to-data workflows.",
+  "description": "ODAP Gateway: reference implementation of the open governance protocol for enterprise AI agents. Review semantic releases, approvals and verifiable evidence for data access.",
   "provider": {
     "name": "open-data-agent-platform",
     "url": "https://github.com/open-data-agent-platform"
@@ -34,7 +34,7 @@
     "typescript"
   ],
   "githubStars": 1,
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-20",
   "official": false,
   "selfHosted": true,
   "license": "NOASSERTION"

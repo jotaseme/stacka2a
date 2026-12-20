@@ -1,0 +1,41 @@
+{
+  "slug": "funding-radar",
+  "name": "Funding Radar",
+  "description": "Cross-venue crypto perp funding-rate arbitrage radar (Hyperliquid, Binance, Bybit, Lighter, dYdX, Aster, Bitget) + Discord/TG push alerts + free MCP server on Cloudflare Workers.",
+  "provider": {
+    "name": "adityawirawan002",
+    "url": "https://github.com/adityawirawan002"
+  },
+  "repository": "https://github.com/adityawirawan002/funding-radar",
+  "category": "enterprise",
+  "tags": [
+    "ai-agents",
+    "arbitrage",
+    "cloudflare-workers",
+    "crypto",
+    "defi",
+    "funding-rate",
+    "hyperliquid",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol"
+  ],
+  "framework": "custom",
+  "language": "typescript",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://funding.monis.dpdns.org",
+  "sdks": [
+    "typescript"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-12-17",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

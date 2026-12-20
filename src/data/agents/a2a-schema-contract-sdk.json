@@ -31,10 +31,10 @@
   "authType": "none",
   "endpointUrl": "https://github.com/a2a-schema-contract/a2a-schema-contract",
   "sdks": [
-    "typescript"
+    "python"
   ],
   "githubStars": 1,
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-12-14",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

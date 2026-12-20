@@ -1,0 +1,41 @@
+{
+  "slug": "hotline",
+  "name": "Hotline",
+  "description": "Reach n8n and Responses API agents over MCP and A2A, and let coding sessions join and get mail.",
+  "provider": {
+    "name": "kubed-io",
+    "url": "https://github.com/kubed-io"
+  },
+  "repository": "https://github.com/kubed-io/hotline",
+  "category": "code-generation",
+  "tags": [
+    "a2a-mcp",
+    "a2a-server",
+    "agent-gateway",
+    "agent-to-agent",
+    "ai-agents",
+    "claude-code",
+    "fastmcp",
+    "mcp",
+    "mcp-server",
+    "multi-agent"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://github.com/kubed-io/hotline/wiki",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 2,
+  "lastUpdated": "2026-12-19",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

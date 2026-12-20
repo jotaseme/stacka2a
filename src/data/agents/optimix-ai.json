@@ -1,0 +1,40 @@
+{
+  "slug": "optimix-ai",
+  "name": "Optimix AI",
+  "description": "Glass-box multi-agent marketing mix & governance system built on MCP v2 and A2A JSON-RPC 2.0. Combines a KKT marginal-utility solver, Adstock Ridge ML causal ROAS attribution, in-memory DuckDB telemetry, and Groq LPU / Ollama inference with enterprise policy guardrails.",
+  "provider": {
+    "name": "rohit-patil-2507",
+    "url": "https://github.com/rohit-patil-2507"
+  },
+  "repository": "https://github.com/rohit-patil-2507/Optimix-AI",
+  "category": "enterprise",
+  "tags": [
+    "duckdb",
+    "explainable-ai",
+    "fastapi",
+    "machin",
+    "machine-learning",
+    "machine-learning-algorithms",
+    "machinelearning-python",
+    "marketing-mix-modeling",
+    "model-context-protocol",
+    "multi-agent-systems"
+  ],
+  "framework": "fastapi",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-12-01",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

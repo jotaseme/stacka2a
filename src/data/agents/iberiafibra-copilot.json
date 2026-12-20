@@ -1,0 +1,40 @@
+{
+  "slug": "iberiafibra-copilot",
+  "name": "Iberiafibra Copilot",
+  "description": "Real-time Telco contact center co-pilot with bidirectional voice delegation (Gemini 3.8 Live), multi-agent orchestration (Google ADK 2.15+ & LangGraph via A2A v1.0), FastMCP 3.4+, Salesforce Agentforce integration, and 3-tier PII/PCI-DSS & EU AI Act Art. 50 guardrails.",
+  "provider": {
+    "name": "carlosmmorera",
+    "url": "https://github.com/carlosmmorera"
+  },
+  "repository": "https://github.com/carlosmmorera/iberiafibra-copilot",
+  "category": "orchestration",
+  "tags": [
+    "contact-center-ai",
+    "fastapi",
+    "fastmcp",
+    "gemini-live-api",
+    "google-adk",
+    "langgraph",
+    "mlflow",
+    "opentelemetry",
+    "salesforce-agentforce-specialist",
+    "terraform"
+  ],
+  "framework": "google-adk",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-12-16",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

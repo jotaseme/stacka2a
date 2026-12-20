@@ -1,0 +1,41 @@
+{
+  "slug": "aiomoqt",
+  "name": "Aiomoqt",
+  "description": "Asyncio Python implementation of Media over QUIC Transport (MoQT),: client, server, moq relay, media packaging and a declarative agent API, over raw QUIC and WebTransport.",
+  "provider": {
+    "name": "gmarzot",
+    "url": "https://github.com/gmarzot"
+  },
+  "repository": "https://github.com/gmarzot/aiomoqt",
+  "category": "media-content",
+  "tags": [
+    "agents",
+    "ai-agents",
+    "asyncio",
+    "live-streaming",
+    "low-latency",
+    "mcp",
+    "media-over-quic",
+    "model-context-protocol",
+    "moq",
+    "moq-relay"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://pypi.org/project/aiomoqt/",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 10,
+  "lastUpdated": "2026-12-20",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

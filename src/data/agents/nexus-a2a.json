@@ -1,0 +1,34 @@
+{
+  "slug": "nexus-a2a",
+  "name": "Nexus A2A",
+  "description": "nexus-a2a is a Python library that lets AI agents talk to each other over HTTP",
+  "provider": {
+    "name": "dhruvil05",
+    "url": "https://github.com/dhruvil05"
+  },
+  "repository": "https://github.com/dhruvil05/nexus-a2a",
+  "category": "general",
+  "tags": [
+    "ai",
+    "package",
+    "pypi",
+    "python"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 1,
+  "lastUpdated": "2026-12-18",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}

@@ -9,15 +9,15 @@
   "repository": "https://github.com/David-Porto-Baraldes/Viveka_Web",
   "category": "security",
   "tags": [
-    "astrology",
-    "bazi",
+    "agentic-commerce",
+    "cybersecurity",
+    "cyclonedx",
     "ephemeris",
-    "gemini-cli-extension",
-    "homouniversalis",
-    "human-design",
-    "iching",
-    "kabbalah",
-    "mayan",
+    "eu-ai-act",
+    "eu-cyber-resilience-act",
+    "fintech",
+    "know-your-agent",
+    "kya",
     "mcp"
   ],
   "framework": "custom",
@@ -34,7 +34,7 @@
     "python"
   ],
   "githubStars": 2,
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-19",
   "official": false,
   "selfHosted": true,
   "license": "Apache-2.0"

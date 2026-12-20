@@ -1,0 +1,42 @@
+{
+  "slug": "agentic-store",
+  "name": "Agentic Store",
+  "description": "Agentic store for software agents: 20 business services with live USD prices, read-only remote MCP server, A2A card, agents.json and llms.txt. Request first, pay USDC (Solana or x402) after the offer. Listing page only, no code.",
+  "provider": {
+    "name": "masterailabs",
+    "url": "https://github.com/masterailabs"
+  },
+  "repository": "https://github.com/masterailabs/agentic-store",
+  "category": "code-generation",
+  "tags": [
+    "agent-commerce",
+    "agentic-commerce",
+    "agentic-store",
+    "agents-json",
+    "ai-agent-tools",
+    "ai-agents",
+    "llms-txt",
+    "marketing-services",
+    "mcp",
+    "mcp-server"
+  ],
+  "framework": "custom",
+  "language": "unknown",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "endpointUrl": "https://masterailabs.com/store",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-12-17",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

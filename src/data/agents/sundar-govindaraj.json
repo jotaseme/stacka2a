@@ -1,0 +1,41 @@
+{
+  "slug": "sundar-govindaraj",
+  "name": "Sundar Govindaraj",
+  "description": "Senior Software Architect | Generative AI | Agentic AI | Python | LangGraph | Azure AI | LLM Engineering",
+  "provider": {
+    "name": "sundar-govindaraj",
+    "url": "https://github.com/sundar-govindaraj"
+  },
+  "repository": "https://github.com/sundar-govindaraj/sundar-govindaraj",
+  "category": "general",
+  "tags": [
+    "agentic-ai",
+    "azure-ai-foundry",
+    "azure-openai",
+    "generative-ai",
+    "langfuse",
+    "langgraph",
+    "llm",
+    "mcp",
+    "python",
+    "rag"
+  ],
+  "framework": "langgraph",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python",
+    "typescript"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-12-12",
+  "official": false,
+  "selfHosted": true,
+  "license": "unknown"
+}

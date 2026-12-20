@@ -1,0 +1,36 @@
+{
+  "slug": "a2a-mcp-travel-agents",
+  "name": "A2A MCP Travel Agents",
+  "description": "Multi-agent travel assistant: an orchestrator discovers flight, hotel and booking agents via A2A agent cards; every tool call goes through an MCP server.",
+  "provider": {
+    "name": "Manohar8142",
+    "url": "https://github.com/Manohar8142"
+  },
+  "repository": "https://github.com/Manohar8142/a2a-mcp-travel-agents",
+  "category": "travel",
+  "tags": [
+    "ai-agents",
+    "fastmcp",
+    "llm",
+    "mcp",
+    "model-context-protocol",
+    "multi-agent-systems"
+  ],
+  "framework": "custom",
+  "language": "python",
+  "skills": [],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "multiTurn": false
+  },
+  "authType": "none",
+  "sdks": [
+    "python"
+  ],
+  "githubStars": 0,
+  "lastUpdated": "2026-10-07",
+  "official": false,
+  "selfHosted": true,
+  "license": "MIT"
+}
